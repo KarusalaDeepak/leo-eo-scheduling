@@ -98,6 +98,14 @@ class Constraints(unittest.TestCase):
         self.assertEqual(original.reservations, altered.reservations)
         self.assertNotEqual(original.margin, altered.margin)
 
+    def test_legacy_margin_uses_exact_archived_capacity_weight(self):
+        instance, task = fixture()
+        # Delivery ends at the deadline, and the capacity sigmoid rounds to one.
+        instance['downlinks'] = {'A': [('G', 10, task['deadline'], 16.0)]}
+        plan = m.build_plan(instance, task, m.Ledger(), ('earliest', 'early'))
+        self.assertEqual(plan.completion, task['deadline'])
+        self.assertEqual(plan.margin, 0.55 * 0.5 + 0.45)
+
     def test_invalid_margin_scales(self):
         for scales in [(0,2),(-1,2),(1800,float('nan'))]:
             i,t=fixture();i['margin_scales']=scales

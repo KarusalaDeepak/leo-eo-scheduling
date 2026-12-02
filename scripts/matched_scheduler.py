@@ -327,7 +327,9 @@ def build_plan(instance, task, ledger, variant, force_sat=None):
     config.validate()
     time_term = sigmoid((task['deadline']-completion)/config.time_scale_seconds)
     capacity_term = sigmoid((capacity-volume)/config.capacity_scale_gb)
-    margin = config.time_mix*time_term + (1-config.time_mix)*capacity_term
+    # The computed complement is one ULP below 0.45 and can break legacy ties.
+    capacity_mix = 0.45 if config == LEGACY_MARGIN_CONFIG else 1 - config.time_mix
+    margin = config.time_mix*time_term + capacity_mix*capacity_term
     congestion = volume/max(capacity,1e-9)
     return Plan(task['id'],observations,deliveries,relays,records,events,completion,
                 volume,capacity,margin,congestion,min(1,congestion)*(1-margin),
