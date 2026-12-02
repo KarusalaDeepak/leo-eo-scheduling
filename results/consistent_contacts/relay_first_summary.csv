@@ -1,0 +1,10 @@
+case,metric,pairs,racs_wins,ties,racs_losses
+three,completed,72,0,72,0
+three,priority,72,0,72,0
+three,relay_requests,72,1,71,0
+twenty,completed,24,2,20,2
+twenty,priority,24,16,6,2
+twenty,relay_requests,24,1,10,13
+all,completed,96,2,92,2
+all,priority,96,16,78,2
+all,relay_requests,96,2,81,13

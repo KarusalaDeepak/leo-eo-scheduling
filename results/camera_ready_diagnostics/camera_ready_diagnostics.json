@@ -1,0 +1,98 @@
+{
+  "scope": {
+    "stress": "combined",
+    "candidate_audit_trajectory": "cross-fitted RACS",
+    "shadow_selectors": [
+      "earliest",
+      "margin",
+      "congestion",
+      "racs"
+    ],
+    "mechanism_policy": "Full margin",
+    "warning": "Shadow-selector disagreement is a same-pool local diagnostic. Mechanism indicators overlap and are not a causal decomposition. The MILP uses a frozen empty-ledger plan pool and is not a global bound."
+  },
+  "inputs": {
+    "datasets": {
+      "S05_Small.json": "1fc97de7f6ecc42f408792fa41bff6babd4e766b5045ec9e11a90c44b7778a6d",
+      "S05_Small_Congested.json": "31fcdd26ef55bb09bf68b9cb879dc0438777e4a918cad5c7ac46c8c3d6551699",
+      "S05_Tiny_CmaxTest.json": "2e572564548d759ea020338e88094b3011bc1919cd37ad9463702e014c6675d4",
+      "S10_Medium.json": "999a2962a1873a37da73a31cd1cbdd7721e65508b672dbbce78febdcb9af8c69",
+      "S10_Medium_Congested.json": "b05e0c1dfb3259aab208ed18b0156507cec3d9840dc3f0d01f2ffbef2bcc7dc0",
+      "S20_Large.json": "b75f9fa30a3a65a2fd1317fb046279460fbbe4da25e54aeea69f2105090b67c9",
+      "S20_Large_Congested.json": "6daf910d484c5b745b0027a85c31fab4da67bd2ff00e52b278fa14a8f90b3c40",
+      "S40_Extra.json": "beef87119450146b2f61661711f40f9ce4417bd5f88ba2abd7594024df9e9f26",
+      "S40_Extra_Congested.json": "28b0ff5697d0b3a9d3279fe0ee826584d2b958bab7d19c5ce1ab7662c3a9d9a9"
+    },
+    "data_audit": {
+      "path": "results/reviewer_revision/data_audit.json",
+      "sha256": "d898d1b7e10c1101da382d0cbb912932c8d1e769fbf21c0f6df066c1749a3207"
+    },
+    "score_fold_configs": {
+      "path": "results/parameter_robustness_complete_2026-11-02/score_fold_configs.json",
+      "sha256": "a75e659cc4f62e828598b8b16a9c78302c200f69a92811a980c250f004f9f3b0"
+    },
+    "milp_csv": {
+      "path": "results/reviewer_revision/restricted_plan_optimum.csv",
+      "sha256": "149eba527a3739da19722bfd43bf51e0771adde2d93e5a1e08803263b3164dd7"
+    }
+  },
+  "common_ledger": {
+    "totals": {
+      "tasks": 315,
+      "nonempty_pools": 259,
+      "multi_plan_pools": 228,
+      "any_selector_disagreement": 217,
+      "racs_vs_margin_disagreement": 103,
+      "racs_vs_earliest_disagreement": 35,
+      "earliest_vs_margin_disagreement": 89,
+      "cross_fitted_racs_completed": 259
+    },
+    "candidate_pool_size_histogram": {
+      "0": 56,
+      "1": 31,
+      "2": 57,
+      "3": 51,
+      "4": 66,
+      "5": 28,
+      "6": 26
+    }
+  },
+  "full_margin_mechanisms": {
+    "completed_requests": 261,
+    "multiple_s2g_windows": 126,
+    "multiple_observing_satellites": 122,
+    "one_hop_relay_used": 58,
+    "relay_transfers": 74,
+    "same_transmitter_multiple_s2g_windows": 5
+  },
+  "completion_aggregation": {
+    "cross_fitted_racs": {
+      "scenario_count": 9,
+      "total_requests": 315,
+      "completed_requests": 259,
+      "macro_mean_completion": 0.6018518518518519,
+      "pooled_request_completion": 0.8222222222222222,
+      "primary_reported_aggregation": "unweighted mean of per-scenario completion fractions"
+    },
+    "full_margin": {
+      "scenario_count": 9,
+      "total_requests": 315,
+      "completed_requests": 261,
+      "macro_mean_completion": 0.6055555555555556,
+      "pooled_request_completion": 0.8285714285714286,
+      "primary_reported_aggregation": "unweighted mean of per-scenario completion fractions"
+    },
+    "warning": "Macro means give each scenario equal weight; pooled rates give each request equal weight."
+  },
+  "frozen_plan_milp": {
+    "cases": 18,
+    "nonempty_cases": 16,
+    "successful_cases": 18,
+    "zero_reported_mip_gap_nonempty_cases": 16,
+    "milp_reward_higher_nonempty_cases": 14,
+    "milp_completion_higher_nonempty_cases": 12,
+    "mean_completion_difference_percentage_points_all_cases": 7.833333333333333,
+    "largest_instance_combined_milp_reward": 339.0,
+    "largest_instance_combined_greedy_reward": 210.0
+  }
+}

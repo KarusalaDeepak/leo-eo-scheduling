@@ -1,0 +1,119 @@
+[
+  {
+    "file": "S05_Small.json",
+    "sha256": "1fc97de7f6ecc42f408792fa41bff6babd4e766b5045ec9e11a90c44b7778a6d",
+    "satellites": 5,
+    "tasks": 15,
+    "observations": 1107,
+    "excluded_short_observations": 167,
+    "config": {
+      "start_utc": "2024-01-01T00:00:00+00:00",
+      "duration_hours": 24,
+      "step_seconds": 240
+    }
+  },
+  {
+    "file": "S05_Small_Congested.json",
+    "sha256": "31fcdd26ef55bb09bf68b9cb879dc0438777e4a918cad5c7ac46c8c3d6551699",
+    "satellites": 5,
+    "tasks": 5,
+    "observations": 197,
+    "excluded_short_observations": 32,
+    "config": {
+      "start_utc": "2024-01-01T00:00:00+00:00",
+      "duration_hours": 24,
+      "step_seconds": 240
+    }
+  },
+  {
+    "file": "S05_Tiny_CmaxTest.json",
+    "sha256": "2e572564548d759ea020338e88094b3011bc1919cd37ad9463702e014c6675d4",
+    "satellites": 5,
+    "tasks": 5,
+    "observations": 38,
+    "excluded_short_observations": 1,
+    "config": {
+      "start_utc": "2024-01-01T00:00:00+00:00",
+      "duration_hours": 6,
+      "step_seconds": 60
+    }
+  },
+  {
+    "file": "S10_Medium.json",
+    "sha256": "999a2962a1873a37da73a31cd1cbdd7721e65508b672dbbce78febdcb9af8c69",
+    "satellites": 10,
+    "tasks": 30,
+    "observations": 3594,
+    "excluded_short_observations": 447,
+    "config": {
+      "start_utc": "2024-01-01T00:00:00+00:00",
+      "duration_hours": 24,
+      "step_seconds": 240
+    }
+  },
+  {
+    "file": "S10_Medium_Congested.json",
+    "sha256": "b05e0c1dfb3259aab208ed18b0156507cec3d9840dc3f0d01f2ffbef2bcc7dc0",
+    "satellites": 10,
+    "tasks": 10,
+    "observations": 1069,
+    "excluded_short_observations": 279,
+    "config": {
+      "start_utc": "2024-01-01T00:00:00+00:00",
+      "duration_hours": 24,
+      "step_seconds": 240
+    }
+  },
+  {
+    "file": "S20_Large.json",
+    "sha256": "b75f9fa30a3a65a2fd1317fb046279460fbbe4da25e54aeea69f2105090b67c9",
+    "satellites": 20,
+    "tasks": 60,
+    "observations": 14252,
+    "excluded_short_observations": 1711,
+    "config": {
+      "start_utc": "2024-01-01T00:00:00+00:00",
+      "duration_hours": 24,
+      "step_seconds": 240
+    }
+  },
+  {
+    "file": "S20_Large_Congested.json",
+    "sha256": "6daf910d484c5b745b0027a85c31fab4da67bd2ff00e52b278fa14a8f90b3c40",
+    "satellites": 20,
+    "tasks": 30,
+    "observations": 6613,
+    "excluded_short_observations": 1689,
+    "config": {
+      "start_utc": "2024-01-01T00:00:00+00:00",
+      "duration_hours": 24,
+      "step_seconds": 240
+    }
+  },
+  {
+    "file": "S40_Extra.json",
+    "sha256": "beef87119450146b2f61661711f40f9ce4417bd5f88ba2abd7594024df9e9f26",
+    "satellites": 40,
+    "tasks": 100,
+    "observations": 48662,
+    "excluded_short_observations": 5880,
+    "config": {
+      "start_utc": "2024-01-01T00:00:00+00:00",
+      "duration_hours": 24,
+      "step_seconds": 240
+    }
+  },
+  {
+    "file": "S40_Extra_Congested.json",
+    "sha256": "28b0ff5697d0b3a9d3279fe0ee826584d2b958bab7d19c5ce1ab7662c3a9d9a9",
+    "satellites": 40,
+    "tasks": 60,
+    "observations": 28331,
+    "excluded_short_observations": 7704,
+    "config": {
+      "start_utc": "2024-01-01T00:00:00+00:00",
+      "duration_hours": 24,
+      "step_seconds": 240
+    }
+  }
+]

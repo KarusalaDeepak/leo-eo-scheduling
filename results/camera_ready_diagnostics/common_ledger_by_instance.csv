@@ -1,0 +1,10 @@
+any_selector_disagreement,cross_fitted_racs_completed,earliest_vs_margin_disagreement,instance,multi_plan_pools,nonempty_pools,racs_vs_earliest_disagreement,racs_vs_margin_disagreement,satellites,tasks
+11,11,9,S05_Small,11,11,0,9,5,15
+0,0,0,S05_Small_Congested,0,0,0,0,5,5
+2,2,1,S05_Tiny_CmaxTest,2,2,1,0,5,5
+22,25,14,S10_Medium,22,25,0,14,10,30
+0,2,0,S10_Medium_Congested,0,2,0,0,10,10
+57,60,42,S20_Large,58,60,6,40,20,60
+9,16,7,S20_Large_Congested,10,16,2,7,20,30
+93,100,12,S40_Extra,99,100,17,22,40,100
+23,43,4,S40_Extra_Congested,26,43,9,11,40,60

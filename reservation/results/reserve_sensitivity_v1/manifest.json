@@ -1,0 +1,321 @@
+{
+  "run_id": "reserve_sensitivity_v1",
+  "seed": 20261204,
+  "cases": {
+    "300": [
+      "development",
+      40,
+      "regular"
+    ],
+    "301": [
+      "development",
+      40,
+      "regular"
+    ],
+    "302": [
+      "development",
+      40,
+      "regular"
+    ],
+    "310": [
+      "development",
+      40,
+      "sparse"
+    ],
+    "311": [
+      "development",
+      40,
+      "sparse"
+    ],
+    "312": [
+      "development",
+      40,
+      "sparse"
+    ],
+    "320": [
+      "development",
+      80,
+      "regular"
+    ],
+    "321": [
+      "development",
+      80,
+      "regular"
+    ],
+    "322": [
+      "development",
+      80,
+      "regular"
+    ],
+    "330": [
+      "development",
+      80,
+      "sparse"
+    ],
+    "331": [
+      "development",
+      80,
+      "sparse"
+    ],
+    "332": [
+      "development",
+      80,
+      "sparse"
+    ],
+    "400": [
+      "test",
+      40,
+      "regular"
+    ],
+    "401": [
+      "test",
+      40,
+      "regular"
+    ],
+    "402": [
+      "test",
+      40,
+      "regular"
+    ],
+    "403": [
+      "test",
+      40,
+      "regular"
+    ],
+    "404": [
+      "test",
+      40,
+      "regular"
+    ],
+    "405": [
+      "test",
+      40,
+      "regular"
+    ],
+    "410": [
+      "test",
+      40,
+      "sparse"
+    ],
+    "411": [
+      "test",
+      40,
+      "sparse"
+    ],
+    "412": [
+      "test",
+      40,
+      "sparse"
+    ],
+    "413": [
+      "test",
+      40,
+      "sparse"
+    ],
+    "414": [
+      "test",
+      40,
+      "sparse"
+    ],
+    "415": [
+      "test",
+      40,
+      "sparse"
+    ],
+    "420": [
+      "test",
+      80,
+      "regular"
+    ],
+    "421": [
+      "test",
+      80,
+      "regular"
+    ],
+    "422": [
+      "test",
+      80,
+      "regular"
+    ],
+    "423": [
+      "test",
+      80,
+      "regular"
+    ],
+    "424": [
+      "test",
+      80,
+      "regular"
+    ],
+    "425": [
+      "test",
+      80,
+      "regular"
+    ],
+    "430": [
+      "test",
+      80,
+      "sparse"
+    ],
+    "431": [
+      "test",
+      80,
+      "sparse"
+    ],
+    "432": [
+      "test",
+      80,
+      "sparse"
+    ],
+    "433": [
+      "test",
+      80,
+      "sparse"
+    ],
+    "434": [
+      "test",
+      80,
+      "sparse"
+    ],
+    "435": [
+      "test",
+      80,
+      "sparse"
+    ]
+  },
+  "chosen": "q95",
+  "development_scores": {
+    "q90": [
+      0.8228611111111112,
+      -2119.9444444444443
+    ],
+    "q95": [
+      0.8246152777777778,
+      -2124.0
+    ],
+    "q99": [
+      0.8201277777777778,
+      -2128.3888888888887
+    ]
+  },
+  "selectors": [
+    "fewest_relays",
+    "racs"
+  ],
+  "methods": [
+    "none",
+    "fixed",
+    "q90",
+    "q95",
+    "q99"
+  ],
+  "draws": 500,
+  "uncertainty": {
+    "low": {
+      "setup_seconds": 1.0,
+      "rate_fraction": 0.05,
+      "end_loss": 0.01
+    },
+    "moderate": {
+      "setup_seconds": 2.0,
+      "rate_fraction": 0.1,
+      "end_loss": 0.03
+    },
+    "high": {
+      "setup_seconds": 4.0,
+      "rate_fraction": 0.2,
+      "end_loss": 0.05
+    }
+  },
+  "reserves": {
+    "low": {
+      "none": {
+        "rate_loss": 0.0,
+        "end_loss": 0.0,
+        "setup_seconds": 0
+      },
+      "fixed": {
+        "rate_loss": 0.1,
+        "end_loss": 0.03,
+        "setup_seconds": 2
+      },
+      "q90": {
+        "rate_loss": 0.04000000000000001,
+        "end_loss": 0.009000000000000001,
+        "setup_seconds": 1
+      },
+      "q95": {
+        "rate_loss": 0.045,
+        "end_loss": 0.0095,
+        "setup_seconds": 1
+      },
+      "q99": {
+        "rate_loss": 0.049,
+        "end_loss": 0.0099,
+        "setup_seconds": 1
+      }
+    },
+    "moderate": {
+      "none": {
+        "rate_loss": 0.0,
+        "end_loss": 0.0,
+        "setup_seconds": 0
+      },
+      "fixed": {
+        "rate_loss": 0.1,
+        "end_loss": 0.03,
+        "setup_seconds": 2
+      },
+      "q90": {
+        "rate_loss": 0.08000000000000002,
+        "end_loss": 0.027,
+        "setup_seconds": 2
+      },
+      "q95": {
+        "rate_loss": 0.09,
+        "end_loss": 0.028499999999999998,
+        "setup_seconds": 2
+      },
+      "q99": {
+        "rate_loss": 0.098,
+        "end_loss": 0.029699999999999997,
+        "setup_seconds": 2
+      }
+    },
+    "high": {
+      "none": {
+        "rate_loss": 0.0,
+        "end_loss": 0.0,
+        "setup_seconds": 0
+      },
+      "fixed": {
+        "rate_loss": 0.1,
+        "end_loss": 0.03,
+        "setup_seconds": 2
+      },
+      "q90": {
+        "rate_loss": 0.16000000000000003,
+        "end_loss": 0.045000000000000005,
+        "setup_seconds": 4
+      },
+      "q95": {
+        "rate_loss": 0.18,
+        "end_loss": 0.0475,
+        "setup_seconds": 4
+      },
+      "q99": {
+        "rate_loss": 0.196,
+        "end_loss": 0.0495,
+        "setup_seconds": 4
+      }
+    }
+  },
+  "source_sha256": {
+    "run_reserve_sensitivity.py": "8e415701cb94ac5425d50749a8c4fcc7674aead4c72a8a78b8b5f02ef695813c",
+    "run_uacg_experiment.py": "8ba77dcf9d7c9779b64d28925d4c4ff2ad3ec3dce65e751aa8ae70e7a4363f9e",
+    "run_matched_generator.py": "48eb37d7fd1d92ad015e1f5e23bda323c0dc16765ab33f3ac0db1912a335f079",
+    "run_reliability_pilot.py": "fef27623148f7c0cbb313602ec900ae8c3701f27c4939ecbdb1b2a9d720fa97c",
+    "matched_scheduler.py": "5381448b2d7c11678b9e9c555efead8c36b86e249d81c75561fb85aa9c48ba97",
+    "full_track_physics.json": "d0ce4c071098246c924f8f5ec987d787e1bd3ce701d6150db7e0e3cadb5529d9"
+  }
+}

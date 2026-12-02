@@ -1,0 +1,10 @@
+completed_requests,instance,multiple_observing_satellites,multiple_s2g_windows,one_hop_relay_used,relay_transfers,same_transmitter_multiple_s2g_windows,tasks
+11,S05_Small,4,4,0,0,0,15
+0,S05_Small_Congested,0,0,0,0,0,5
+2,S05_Tiny_CmaxTest,0,0,0,0,0,5
+25,S10_Medium,10,10,2,2,1,30
+2,S10_Medium_Congested,2,2,1,2,0,10
+60,S20_Large,26,27,7,9,1,60
+16,S20_Large_Congested,8,8,6,9,0,30
+100,S40_Extra,43,44,14,15,1,100
+45,S40_Extra_Congested,29,31,28,37,2,60

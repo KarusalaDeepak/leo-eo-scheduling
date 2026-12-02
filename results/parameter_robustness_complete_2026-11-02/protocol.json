@@ -1,0 +1,1510 @@
+{
+  "caveat": "Fleet-size folds are benchmark groups, not independent operators or field deployments. Factorial stresses are controlled transformations.",
+  "configuration": {
+    "deadline_floor_sensitivity_seconds": [
+      1,
+      30,
+      60,
+      120
+    ],
+    "factorial_profiles": [
+      {
+        "bandwidth_factor": 1.0,
+        "deadline_factor": 1.0,
+        "label": "d1.00_b1.00_v1.00",
+        "volume_factor": 1.0
+      },
+      {
+        "bandwidth_factor": 1.0,
+        "deadline_factor": 1.0,
+        "label": "d1.00_b1.00_v1.20",
+        "volume_factor": 1.2
+      },
+      {
+        "bandwidth_factor": 1.0,
+        "deadline_factor": 1.0,
+        "label": "d1.00_b1.00_v1.35",
+        "volume_factor": 1.35
+      },
+      {
+        "bandwidth_factor": 1.0,
+        "deadline_factor": 1.0,
+        "label": "d1.00_b1.00_v1.50",
+        "volume_factor": 1.5
+      },
+      {
+        "bandwidth_factor": 0.8,
+        "deadline_factor": 1.0,
+        "label": "d1.00_b0.80_v1.00",
+        "volume_factor": 1.0
+      },
+      {
+        "bandwidth_factor": 0.8,
+        "deadline_factor": 1.0,
+        "label": "d1.00_b0.80_v1.20",
+        "volume_factor": 1.2
+      },
+      {
+        "bandwidth_factor": 0.8,
+        "deadline_factor": 1.0,
+        "label": "d1.00_b0.80_v1.35",
+        "volume_factor": 1.35
+      },
+      {
+        "bandwidth_factor": 0.8,
+        "deadline_factor": 1.0,
+        "label": "d1.00_b0.80_v1.50",
+        "volume_factor": 1.5
+      },
+      {
+        "bandwidth_factor": 0.65,
+        "deadline_factor": 1.0,
+        "label": "d1.00_b0.65_v1.00",
+        "volume_factor": 1.0
+      },
+      {
+        "bandwidth_factor": 0.65,
+        "deadline_factor": 1.0,
+        "label": "d1.00_b0.65_v1.20",
+        "volume_factor": 1.2
+      },
+      {
+        "bandwidth_factor": 0.65,
+        "deadline_factor": 1.0,
+        "label": "d1.00_b0.65_v1.35",
+        "volume_factor": 1.35
+      },
+      {
+        "bandwidth_factor": 0.65,
+        "deadline_factor": 1.0,
+        "label": "d1.00_b0.65_v1.50",
+        "volume_factor": 1.5
+      },
+      {
+        "bandwidth_factor": 0.5,
+        "deadline_factor": 1.0,
+        "label": "d1.00_b0.50_v1.00",
+        "volume_factor": 1.0
+      },
+      {
+        "bandwidth_factor": 0.5,
+        "deadline_factor": 1.0,
+        "label": "d1.00_b0.50_v1.20",
+        "volume_factor": 1.2
+      },
+      {
+        "bandwidth_factor": 0.5,
+        "deadline_factor": 1.0,
+        "label": "d1.00_b0.50_v1.35",
+        "volume_factor": 1.35
+      },
+      {
+        "bandwidth_factor": 0.5,
+        "deadline_factor": 1.0,
+        "label": "d1.00_b0.50_v1.50",
+        "volume_factor": 1.5
+      },
+      {
+        "bandwidth_factor": 1.0,
+        "deadline_factor": 0.85,
+        "label": "d0.85_b1.00_v1.00",
+        "volume_factor": 1.0
+      },
+      {
+        "bandwidth_factor": 1.0,
+        "deadline_factor": 0.85,
+        "label": "d0.85_b1.00_v1.20",
+        "volume_factor": 1.2
+      },
+      {
+        "bandwidth_factor": 1.0,
+        "deadline_factor": 0.85,
+        "label": "d0.85_b1.00_v1.35",
+        "volume_factor": 1.35
+      },
+      {
+        "bandwidth_factor": 1.0,
+        "deadline_factor": 0.85,
+        "label": "d0.85_b1.00_v1.50",
+        "volume_factor": 1.5
+      },
+      {
+        "bandwidth_factor": 0.8,
+        "deadline_factor": 0.85,
+        "label": "d0.85_b0.80_v1.00",
+        "volume_factor": 1.0
+      },
+      {
+        "bandwidth_factor": 0.8,
+        "deadline_factor": 0.85,
+        "label": "d0.85_b0.80_v1.20",
+        "volume_factor": 1.2
+      },
+      {
+        "bandwidth_factor": 0.8,
+        "deadline_factor": 0.85,
+        "label": "d0.85_b0.80_v1.35",
+        "volume_factor": 1.35
+      },
+      {
+        "bandwidth_factor": 0.8,
+        "deadline_factor": 0.85,
+        "label": "d0.85_b0.80_v1.50",
+        "volume_factor": 1.5
+      },
+      {
+        "bandwidth_factor": 0.65,
+        "deadline_factor": 0.85,
+        "label": "d0.85_b0.65_v1.00",
+        "volume_factor": 1.0
+      },
+      {
+        "bandwidth_factor": 0.65,
+        "deadline_factor": 0.85,
+        "label": "d0.85_b0.65_v1.20",
+        "volume_factor": 1.2
+      },
+      {
+        "bandwidth_factor": 0.65,
+        "deadline_factor": 0.85,
+        "label": "d0.85_b0.65_v1.35",
+        "volume_factor": 1.35
+      },
+      {
+        "bandwidth_factor": 0.65,
+        "deadline_factor": 0.85,
+        "label": "d0.85_b0.65_v1.50",
+        "volume_factor": 1.5
+      },
+      {
+        "bandwidth_factor": 0.5,
+        "deadline_factor": 0.85,
+        "label": "d0.85_b0.50_v1.00",
+        "volume_factor": 1.0
+      },
+      {
+        "bandwidth_factor": 0.5,
+        "deadline_factor": 0.85,
+        "label": "d0.85_b0.50_v1.20",
+        "volume_factor": 1.2
+      },
+      {
+        "bandwidth_factor": 0.5,
+        "deadline_factor": 0.85,
+        "label": "d0.85_b0.50_v1.35",
+        "volume_factor": 1.35
+      },
+      {
+        "bandwidth_factor": 0.5,
+        "deadline_factor": 0.85,
+        "label": "d0.85_b0.50_v1.50",
+        "volume_factor": 1.5
+      },
+      {
+        "bandwidth_factor": 1.0,
+        "deadline_factor": 0.7,
+        "label": "d0.70_b1.00_v1.00",
+        "volume_factor": 1.0
+      },
+      {
+        "bandwidth_factor": 1.0,
+        "deadline_factor": 0.7,
+        "label": "d0.70_b1.00_v1.20",
+        "volume_factor": 1.2
+      },
+      {
+        "bandwidth_factor": 1.0,
+        "deadline_factor": 0.7,
+        "label": "d0.70_b1.00_v1.35",
+        "volume_factor": 1.35
+      },
+      {
+        "bandwidth_factor": 1.0,
+        "deadline_factor": 0.7,
+        "label": "d0.70_b1.00_v1.50",
+        "volume_factor": 1.5
+      },
+      {
+        "bandwidth_factor": 0.8,
+        "deadline_factor": 0.7,
+        "label": "d0.70_b0.80_v1.00",
+        "volume_factor": 1.0
+      },
+      {
+        "bandwidth_factor": 0.8,
+        "deadline_factor": 0.7,
+        "label": "d0.70_b0.80_v1.20",
+        "volume_factor": 1.2
+      },
+      {
+        "bandwidth_factor": 0.8,
+        "deadline_factor": 0.7,
+        "label": "d0.70_b0.80_v1.35",
+        "volume_factor": 1.35
+      },
+      {
+        "bandwidth_factor": 0.8,
+        "deadline_factor": 0.7,
+        "label": "d0.70_b0.80_v1.50",
+        "volume_factor": 1.5
+      },
+      {
+        "bandwidth_factor": 0.65,
+        "deadline_factor": 0.7,
+        "label": "d0.70_b0.65_v1.00",
+        "volume_factor": 1.0
+      },
+      {
+        "bandwidth_factor": 0.65,
+        "deadline_factor": 0.7,
+        "label": "d0.70_b0.65_v1.20",
+        "volume_factor": 1.2
+      },
+      {
+        "bandwidth_factor": 0.65,
+        "deadline_factor": 0.7,
+        "label": "d0.70_b0.65_v1.35",
+        "volume_factor": 1.35
+      },
+      {
+        "bandwidth_factor": 0.65,
+        "deadline_factor": 0.7,
+        "label": "d0.70_b0.65_v1.50",
+        "volume_factor": 1.5
+      },
+      {
+        "bandwidth_factor": 0.5,
+        "deadline_factor": 0.7,
+        "label": "d0.70_b0.50_v1.00",
+        "volume_factor": 1.0
+      },
+      {
+        "bandwidth_factor": 0.5,
+        "deadline_factor": 0.7,
+        "label": "d0.70_b0.50_v1.20",
+        "volume_factor": 1.2
+      },
+      {
+        "bandwidth_factor": 0.5,
+        "deadline_factor": 0.7,
+        "label": "d0.70_b0.50_v1.35",
+        "volume_factor": 1.35
+      },
+      {
+        "bandwidth_factor": 0.5,
+        "deadline_factor": 0.7,
+        "label": "d0.70_b0.50_v1.50",
+        "volume_factor": 1.5
+      },
+      {
+        "bandwidth_factor": 1.0,
+        "deadline_factor": 0.55,
+        "label": "d0.55_b1.00_v1.00",
+        "volume_factor": 1.0
+      },
+      {
+        "bandwidth_factor": 1.0,
+        "deadline_factor": 0.55,
+        "label": "d0.55_b1.00_v1.20",
+        "volume_factor": 1.2
+      },
+      {
+        "bandwidth_factor": 1.0,
+        "deadline_factor": 0.55,
+        "label": "d0.55_b1.00_v1.35",
+        "volume_factor": 1.35
+      },
+      {
+        "bandwidth_factor": 1.0,
+        "deadline_factor": 0.55,
+        "label": "d0.55_b1.00_v1.50",
+        "volume_factor": 1.5
+      },
+      {
+        "bandwidth_factor": 0.8,
+        "deadline_factor": 0.55,
+        "label": "d0.55_b0.80_v1.00",
+        "volume_factor": 1.0
+      },
+      {
+        "bandwidth_factor": 0.8,
+        "deadline_factor": 0.55,
+        "label": "d0.55_b0.80_v1.20",
+        "volume_factor": 1.2
+      },
+      {
+        "bandwidth_factor": 0.8,
+        "deadline_factor": 0.55,
+        "label": "d0.55_b0.80_v1.35",
+        "volume_factor": 1.35
+      },
+      {
+        "bandwidth_factor": 0.8,
+        "deadline_factor": 0.55,
+        "label": "d0.55_b0.80_v1.50",
+        "volume_factor": 1.5
+      },
+      {
+        "bandwidth_factor": 0.65,
+        "deadline_factor": 0.55,
+        "label": "d0.55_b0.65_v1.00",
+        "volume_factor": 1.0
+      },
+      {
+        "bandwidth_factor": 0.65,
+        "deadline_factor": 0.55,
+        "label": "d0.55_b0.65_v1.20",
+        "volume_factor": 1.2
+      },
+      {
+        "bandwidth_factor": 0.65,
+        "deadline_factor": 0.55,
+        "label": "d0.55_b0.65_v1.35",
+        "volume_factor": 1.35
+      },
+      {
+        "bandwidth_factor": 0.65,
+        "deadline_factor": 0.55,
+        "label": "d0.55_b0.65_v1.50",
+        "volume_factor": 1.5
+      },
+      {
+        "bandwidth_factor": 0.5,
+        "deadline_factor": 0.55,
+        "label": "d0.55_b0.50_v1.00",
+        "volume_factor": 1.0
+      },
+      {
+        "bandwidth_factor": 0.5,
+        "deadline_factor": 0.55,
+        "label": "d0.55_b0.50_v1.20",
+        "volume_factor": 1.2
+      },
+      {
+        "bandwidth_factor": 0.5,
+        "deadline_factor": 0.55,
+        "label": "d0.55_b0.50_v1.35",
+        "volume_factor": 1.35
+      },
+      {
+        "bandwidth_factor": 0.5,
+        "deadline_factor": 0.55,
+        "label": "d0.55_b0.50_v1.50",
+        "volume_factor": 1.5
+      }
+    ],
+    "learned_configs": [
+      {
+        "forest": {
+          "max_depth": 5,
+          "max_features": 1.0,
+          "min_samples_leaf": 5,
+          "n_estimators": 64,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 0.55,
+          "time_scale_seconds": 1800.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 5,
+          "max_features": 0.5,
+          "min_samples_leaf": 5,
+          "n_estimators": 128,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 4.0,
+          "time_mix": 1.0,
+          "time_scale_seconds": 3600.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 5,
+          "max_features": 1.0,
+          "min_samples_leaf": 10,
+          "n_estimators": 64,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 1.0,
+          "time_mix": 0.25,
+          "time_scale_seconds": 3600.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 3,
+          "max_features": 0.75,
+          "min_samples_leaf": 5,
+          "n_estimators": 32,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 0.25,
+          "time_scale_seconds": 3600.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 8,
+          "max_features": 1.0,
+          "min_samples_leaf": 10,
+          "n_estimators": 128,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 0.25,
+          "time_scale_seconds": 3600.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 8,
+          "max_features": 0.75,
+          "min_samples_leaf": 5,
+          "n_estimators": 128,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 0.75,
+          "time_scale_seconds": 900.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": null,
+          "max_features": 0.5,
+          "min_samples_leaf": 10,
+          "n_estimators": 64,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 1.0,
+          "time_mix": 0.5,
+          "time_scale_seconds": 3600.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 8,
+          "max_features": 1.0,
+          "min_samples_leaf": 2,
+          "n_estimators": 128,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 1.0,
+          "time_scale_seconds": 3600.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 5,
+          "max_features": 1.0,
+          "min_samples_leaf": 10,
+          "n_estimators": 128,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 0.0,
+          "time_scale_seconds": 1800.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 5,
+          "max_features": 1.0,
+          "min_samples_leaf": 2,
+          "n_estimators": 32,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 1.0,
+          "time_mix": 1.0,
+          "time_scale_seconds": 3600.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": null,
+          "max_features": 0.5,
+          "min_samples_leaf": 10,
+          "n_estimators": 32,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 1.0,
+          "time_mix": 0.75,
+          "time_scale_seconds": 1800.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 8,
+          "max_features": 0.75,
+          "min_samples_leaf": 5,
+          "n_estimators": 64,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 1.0,
+          "time_mix": 0.75,
+          "time_scale_seconds": 3600.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 5,
+          "max_features": 0.75,
+          "min_samples_leaf": 5,
+          "n_estimators": 32,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 4.0,
+          "time_mix": 0.0,
+          "time_scale_seconds": 3600.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 8,
+          "max_features": 1.0,
+          "min_samples_leaf": 2,
+          "n_estimators": 128,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 4.0,
+          "time_mix": 0.25,
+          "time_scale_seconds": 900.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": null,
+          "max_features": 1.0,
+          "min_samples_leaf": 10,
+          "n_estimators": 64,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 4.0,
+          "time_mix": 0.25,
+          "time_scale_seconds": 1800.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 3,
+          "max_features": 0.75,
+          "min_samples_leaf": 5,
+          "n_estimators": 32,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 4.0,
+          "time_mix": 1.0,
+          "time_scale_seconds": 1800.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 3,
+          "max_features": 0.5,
+          "min_samples_leaf": 5,
+          "n_estimators": 64,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 1.0,
+          "time_scale_seconds": 1800.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 8,
+          "max_features": 1.0,
+          "min_samples_leaf": 2,
+          "n_estimators": 64,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 1.0,
+          "time_mix": 0.55,
+          "time_scale_seconds": 1800.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": null,
+          "max_features": 0.5,
+          "min_samples_leaf": 2,
+          "n_estimators": 32,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 4.0,
+          "time_mix": 1.0,
+          "time_scale_seconds": 1800.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 5,
+          "max_features": 1.0,
+          "min_samples_leaf": 10,
+          "n_estimators": 64,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 4.0,
+          "time_mix": 1.0,
+          "time_scale_seconds": 900.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 5,
+          "max_features": 0.5,
+          "min_samples_leaf": 2,
+          "n_estimators": 128,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 0.0,
+          "time_scale_seconds": 3600.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 3,
+          "max_features": 0.75,
+          "min_samples_leaf": 10,
+          "n_estimators": 128,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 0.75,
+          "time_scale_seconds": 900.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": null,
+          "max_features": 1.0,
+          "min_samples_leaf": 2,
+          "n_estimators": 128,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 1.0,
+          "time_mix": 0.0,
+          "time_scale_seconds": 900.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 5,
+          "max_features": 1.0,
+          "min_samples_leaf": 5,
+          "n_estimators": 128,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 4.0,
+          "time_mix": 0.0,
+          "time_scale_seconds": 900.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 3,
+          "max_features": 0.75,
+          "min_samples_leaf": 5,
+          "n_estimators": 64,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 1.0,
+          "time_mix": 0.55,
+          "time_scale_seconds": 900.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 8,
+          "max_features": 1.0,
+          "min_samples_leaf": 10,
+          "n_estimators": 64,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 0.25,
+          "time_scale_seconds": 900.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 3,
+          "max_features": 1.0,
+          "min_samples_leaf": 2,
+          "n_estimators": 32,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 0.75,
+          "time_scale_seconds": 1800.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 3,
+          "max_features": 1.0,
+          "min_samples_leaf": 10,
+          "n_estimators": 64,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 1.0,
+          "time_mix": 0.25,
+          "time_scale_seconds": 3600.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": null,
+          "max_features": 0.5,
+          "min_samples_leaf": 5,
+          "n_estimators": 128,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 0.5,
+          "time_scale_seconds": 3600.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 5,
+          "max_features": 0.75,
+          "min_samples_leaf": 10,
+          "n_estimators": 128,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 0.75,
+          "time_scale_seconds": 900.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 5,
+          "max_features": 1.0,
+          "min_samples_leaf": 5,
+          "n_estimators": 32,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 4.0,
+          "time_mix": 0.75,
+          "time_scale_seconds": 3600.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 5,
+          "max_features": 0.75,
+          "min_samples_leaf": 2,
+          "n_estimators": 128,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 0.25,
+          "time_scale_seconds": 900.0
+        }
+      },
+      {
+        "forest": {
+          "max_depth": 5,
+          "max_features": 1.0,
+          "min_samples_leaf": 2,
+          "n_estimators": 64,
+          "random_state": 20261003
+        },
+        "margin": {
+          "capacity_scale_gb": 4.0,
+          "time_mix": 0.5,
+          "time_scale_seconds": 1800.0
+        }
+      }
+    ],
+    "named_stresses": [
+      "base",
+      "tight_deadline",
+      "reduced_bandwidth",
+      "high_volume",
+      "combined"
+    ],
+    "priority_band_definitions": {
+      "five_equal_width": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "reported_3_3_4": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          7,
+          10
+        ]
+      ],
+      "two_equal_width": [
+        [
+          1,
+          5
+        ],
+        [
+          6,
+          10
+        ]
+      ]
+    },
+    "rf_skipped": false,
+    "score_configs": [
+      {
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 0.55,
+          "time_scale_seconds": 1800.0
+        },
+        "weights": {
+          "congestion": 0.3013698630136986,
+          "delay": 0.02054794520547945,
+          "margin": 0.38356164383561636,
+          "relay": 0.02054794520547945,
+          "risk": 0.2191780821917808,
+          "spread": 0.0547945205479452
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 0.5,
+          "time_scale_seconds": 1800.0
+        },
+        "weights": {
+          "congestion": 0.16666666666666666,
+          "delay": 0.16666666666666666,
+          "margin": 0.16666666666666666,
+          "relay": 0.16666666666666666,
+          "risk": 0.16666666666666666,
+          "spread": 0.16666666666666666
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 4.0,
+          "time_mix": 1.0,
+          "time_scale_seconds": 1800.0
+        },
+        "weights": {
+          "congestion": 0.23048991836127197,
+          "delay": 0.16426205888097845,
+          "margin": 0.15393756616548607,
+          "relay": 0.12442242868880989,
+          "risk": 0.19021925636909992,
+          "spread": 0.13666877153435372
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 4.0,
+          "time_mix": 0.25,
+          "time_scale_seconds": 3600.0
+        },
+        "weights": {
+          "congestion": 0.20492853082660273,
+          "delay": 0.1964173210892734,
+          "margin": 0.03497774133752709,
+          "relay": 0.024525653741246035,
+          "risk": 0.17797385260772247,
+          "spread": 0.3611769003976283
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 0.75,
+          "time_scale_seconds": 3600.0
+        },
+        "weights": {
+          "congestion": 0.12632857346373777,
+          "delay": 0.03618991797418976,
+          "margin": 0.02647175584715218,
+          "relay": 0.46557564578959904,
+          "risk": 0.33535959716821256,
+          "spread": 0.010074509757108762
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 0.0,
+          "time_scale_seconds": 900.0
+        },
+        "weights": {
+          "congestion": 0.004807738421177291,
+          "delay": 0.031550282940855386,
+          "margin": 0.20491096271135947,
+          "relay": 0.3846946890120745,
+          "risk": 0.31751408749807053,
+          "spread": 0.056522239416462706
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 4.0,
+          "time_mix": 0.25,
+          "time_scale_seconds": 900.0
+        },
+        "weights": {
+          "congestion": 0.01386588504028293,
+          "delay": 0.3919059187311909,
+          "margin": 0.03554565218316529,
+          "relay": 0.19010118281117863,
+          "risk": 0.3127594672666224,
+          "spread": 0.05582189396755972
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 4.0,
+          "time_mix": 1.0,
+          "time_scale_seconds": 900.0
+        },
+        "weights": {
+          "congestion": 0.09410774672921511,
+          "delay": 0.18516093232788977,
+          "margin": 0.5468577962820451,
+          "relay": 0.02619827816614288,
+          "risk": 0.039799831675776824,
+          "spread": 0.10787541481893041
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 0.0,
+          "time_scale_seconds": 1800.0
+        },
+        "weights": {
+          "congestion": 0.19282647526908023,
+          "delay": 0.31054802197956544,
+          "margin": 0.16160457159608388,
+          "relay": 0.18935454313724034,
+          "risk": 0.10136342301484633,
+          "spread": 0.044302965003183835
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 1.0,
+          "time_scale_seconds": 900.0
+        },
+        "weights": {
+          "congestion": 0.02933879097422214,
+          "delay": 0.05425347070497892,
+          "margin": 0.48783637855431966,
+          "relay": 0.290264990391168,
+          "risk": 0.06601382150204711,
+          "spread": 0.0722925478732643
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 1.0,
+          "time_scale_seconds": 1800.0
+        },
+        "weights": {
+          "congestion": 0.09765211293233525,
+          "delay": 0.12539978781911507,
+          "margin": 0.05611901501421452,
+          "relay": 0.025948021635863197,
+          "risk": 0.6503189840668284,
+          "spread": 0.04456207853164353
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 1.0,
+          "time_scale_seconds": 3600.0
+        },
+        "weights": {
+          "congestion": 0.2580118129156169,
+          "delay": 0.0010945848404898292,
+          "margin": 0.6665551553478765,
+          "relay": 0.027554507407834324,
+          "risk": 0.007720566031016022,
+          "spread": 0.03906337345716641
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 1.0,
+          "time_mix": 1.0,
+          "time_scale_seconds": 3600.0
+        },
+        "weights": {
+          "congestion": 0.24923589840971855,
+          "delay": 0.11686813800362184,
+          "margin": 0.23819749248139074,
+          "relay": 0.17643712096258887,
+          "risk": 0.21742001852653425,
+          "spread": 0.0018413316161456812
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 0.5,
+          "time_scale_seconds": 900.0
+        },
+        "weights": {
+          "congestion": 0.006870114290744501,
+          "delay": 0.02541763850331717,
+          "margin": 0.13529553148690687,
+          "relay": 0.5255826567545767,
+          "risk": 0.04601613749957845,
+          "spread": 0.2608179214648762
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 0.55,
+          "time_scale_seconds": 900.0
+        },
+        "weights": {
+          "congestion": 0.01148894627032107,
+          "delay": 0.38806919335221407,
+          "margin": 0.09916676086331358,
+          "relay": 0.042461367472242974,
+          "risk": 0.14690194835085413,
+          "spread": 0.311911783691054
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 1.0,
+          "time_mix": 0.25,
+          "time_scale_seconds": 3600.0
+        },
+        "weights": {
+          "congestion": 0.09937588455566768,
+          "delay": 0.2553893522510101,
+          "margin": 0.008704724619982085,
+          "relay": 0.26126774449081636,
+          "risk": 0.04356978230125198,
+          "spread": 0.33169251178127185
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 0.0,
+          "time_scale_seconds": 3600.0
+        },
+        "weights": {
+          "congestion": 0.12555857620931607,
+          "delay": 0.07626743665969518,
+          "margin": 0.283554989336027,
+          "relay": 0.29991855582309046,
+          "risk": 0.15223236027695644,
+          "spread": 0.06246808169491475
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 4.0,
+          "time_mix": 0.0,
+          "time_scale_seconds": 1800.0
+        },
+        "weights": {
+          "congestion": 0.020850827741987883,
+          "delay": 0.41964863986840006,
+          "margin": 0.25951670156350176,
+          "relay": 0.18428614806254381,
+          "risk": 0.002704011105216726,
+          "spread": 0.11299367165834968
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 1.0,
+          "time_mix": 0.5,
+          "time_scale_seconds": 3600.0
+        },
+        "weights": {
+          "congestion": 0.48930127442798144,
+          "delay": 0.018098453084865622,
+          "margin": 0.035643081490189896,
+          "relay": 0.08962159356840338,
+          "risk": 0.32572255891947344,
+          "spread": 0.04161303850908624
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 1.0,
+          "time_mix": 0.75,
+          "time_scale_seconds": 3600.0
+        },
+        "weights": {
+          "congestion": 0.003460173236686599,
+          "delay": 0.32579981447604484,
+          "margin": 0.3583242973791758,
+          "relay": 0.03310611687055928,
+          "risk": 0.22840326013832263,
+          "spread": 0.05090633789921084
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 1.0,
+          "time_scale_seconds": 900.0
+        },
+        "weights": {
+          "congestion": 0.030693075453041473,
+          "delay": 0.2903237846247989,
+          "margin": 0.01821259473687228,
+          "relay": 0.05472764788242502,
+          "risk": 0.5267147421747655,
+          "spread": 0.07932815512809668
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 1.0,
+          "time_mix": 0.5,
+          "time_scale_seconds": 3600.0
+        },
+        "weights": {
+          "congestion": 0.051824110137133776,
+          "delay": 0.08863518206131576,
+          "margin": 0.047270058921804005,
+          "relay": 0.7977161717545852,
+          "risk": 0.007354591760481029,
+          "spread": 0.007199885364680141
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 0.25,
+          "time_scale_seconds": 900.0
+        },
+        "weights": {
+          "congestion": 0.3695952291565284,
+          "delay": 0.22184868580828548,
+          "margin": 0.12751791495762696,
+          "relay": 0.002927435112625253,
+          "risk": 0.0352737923897435,
+          "spread": 0.24283694257519034
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 4.0,
+          "time_mix": 0.5,
+          "time_scale_seconds": 3600.0
+        },
+        "weights": {
+          "congestion": 0.005599528084857428,
+          "delay": 0.12691085485481626,
+          "margin": 0.5060033157146955,
+          "relay": 0.11459708151847785,
+          "risk": 0.0026413276464129715,
+          "spread": 0.24424789218074006
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 0.55,
+          "time_scale_seconds": 3600.0
+        },
+        "weights": {
+          "congestion": 0.3171593671512172,
+          "delay": 0.26301288682117524,
+          "margin": 0.06881614249351144,
+          "relay": 0.2861543761424353,
+          "risk": 0.03477853081395836,
+          "spread": 0.030078696577702582
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 0.75,
+          "time_scale_seconds": 900.0
+        },
+        "weights": {
+          "congestion": 0.2597158561022752,
+          "delay": 0.04511035090255001,
+          "margin": 0.2756175356494641,
+          "relay": 0.21654526530668924,
+          "risk": 0.043831822932306065,
+          "spread": 0.15917916910671542
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 4.0,
+          "time_mix": 0.25,
+          "time_scale_seconds": 900.0
+        },
+        "weights": {
+          "congestion": 0.01773401079688145,
+          "delay": 0.17365663897033898,
+          "margin": 0.46683503650162833,
+          "relay": 0.10466821136957974,
+          "risk": 0.23500009560353785,
+          "spread": 0.002106006758033717
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 4.0,
+          "time_mix": 1.0,
+          "time_scale_seconds": 1800.0
+        },
+        "weights": {
+          "congestion": 0.014839470242976435,
+          "delay": 0.07486365651065885,
+          "margin": 0.21451304577134742,
+          "relay": 0.1622974977607088,
+          "risk": 0.08493290046629598,
+          "spread": 0.4485534292480124
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 4.0,
+          "time_mix": 1.0,
+          "time_scale_seconds": 3600.0
+        },
+        "weights": {
+          "congestion": 0.11041382314528843,
+          "delay": 0.17327058013596752,
+          "margin": 0.024492722145286597,
+          "relay": 0.11248543119422204,
+          "risk": 0.31428028860111107,
+          "spread": 0.26505715477812425
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 4.0,
+          "time_mix": 0.55,
+          "time_scale_seconds": 3600.0
+        },
+        "weights": {
+          "congestion": 0.1553237679260265,
+          "delay": 0.04629892404984684,
+          "margin": 0.6067750521392196,
+          "relay": 0.05532317744250276,
+          "risk": 0.048277549761851925,
+          "spread": 0.0880015286805524
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 4.0,
+          "time_mix": 1.0,
+          "time_scale_seconds": 900.0
+        },
+        "weights": {
+          "congestion": 0.17329054256742327,
+          "delay": 0.21400719601579263,
+          "margin": 0.29215910509472653,
+          "relay": 0.05349131720836568,
+          "risk": 0.04092020372657692,
+          "spread": 0.226131635387115
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 1.0,
+          "time_mix": 0.75,
+          "time_scale_seconds": 900.0
+        },
+        "weights": {
+          "congestion": 0.2343703910790932,
+          "delay": 0.13496083629660457,
+          "margin": 0.5012190138030149,
+          "relay": 0.006787275558251318,
+          "risk": 0.0708932231610983,
+          "spread": 0.05176926010193782
+        }
+      },
+      {
+        "margin": {
+          "capacity_scale_gb": 2.0,
+          "time_mix": 0.5,
+          "time_scale_seconds": 3600.0
+        },
+        "weights": {
+          "congestion": 0.2030854918370113,
+          "delay": 0.07290987724827701,
+          "margin": 0.16727519901699764,
+          "relay": 0.06995295014418415,
+          "risk": 0.0615737139441525,
+          "spread": 0.42520276780937755
+        }
+      }
+    ],
+    "seed": 20261003
+  },
+  "configuration_sha256": "e2951fa49d4d71ca68efa7dd886dbe75b178cffaabf023c9a84458eb3bc994fc",
+  "dataset_archive": {
+    "bytes": 754325,
+    "file": "dataset.zip",
+    "sha256": "1a69c884d7853edc387318267831210a2cdd5eb68e7822a3f45b15c7f4611ef9"
+  },
+  "datasets": [
+    {
+      "bytes": 223300,
+      "file": "S05_Small.json",
+      "instance": "S05_Small",
+      "satellites": 5,
+      "sha256": "1fc97de7f6ecc42f408792fa41bff6babd4e766b5045ec9e11a90c44b7778a6d",
+      "tasks": 15
+    },
+    {
+      "bytes": 54465,
+      "file": "S05_Small_Congested.json",
+      "instance": "S05_Small_Congested",
+      "satellites": 5,
+      "sha256": "31fcdd26ef55bb09bf68b9cb879dc0438777e4a918cad5c7ac46c8c3d6551699",
+      "tasks": 5
+    },
+    {
+      "bytes": 16483,
+      "file": "S05_Tiny_CmaxTest.json",
+      "instance": "S05_Tiny_CmaxTest",
+      "satellites": 5,
+      "sha256": "2e572564548d759ea020338e88094b3011bc1919cd37ad9463702e014c6675d4",
+      "tasks": 5
+    },
+    {
+      "bytes": 678798,
+      "file": "S10_Medium.json",
+      "instance": "S10_Medium",
+      "satellites": 10,
+      "sha256": "999a2962a1873a37da73a31cd1cbdd7721e65508b672dbbce78febdcb9af8c69",
+      "tasks": 30
+    },
+    {
+      "bytes": 222416,
+      "file": "S10_Medium_Congested.json",
+      "instance": "S10_Medium_Congested",
+      "satellites": 10,
+      "sha256": "b05e0c1dfb3259aab208ed18b0156507cec3d9840dc3f0d01f2ffbef2bcc7dc0",
+      "tasks": 10
+    },
+    {
+      "bytes": 2543783,
+      "file": "S20_Large.json",
+      "instance": "S20_Large",
+      "satellites": 20,
+      "sha256": "b75f9fa30a3a65a2fd1317fb046279460fbbe4da25e54aeea69f2105090b67c9",
+      "tasks": 60
+    },
+    {
+      "bytes": 1202702,
+      "file": "S20_Large_Congested.json",
+      "instance": "S20_Large_Congested",
+      "satellites": 20,
+      "sha256": "6daf910d484c5b745b0027a85c31fab4da67bd2ff00e52b278fa14a8f90b3c40",
+      "tasks": 30
+    },
+    {
+      "bytes": 8459701,
+      "file": "S40_Extra.json",
+      "instance": "S40_Extra",
+      "satellites": 40,
+      "sha256": "beef87119450146b2f61661711f40f9ce4417bd5f88ba2abd7594024df9e9f26",
+      "tasks": 100
+    },
+    {
+      "bytes": 4945687,
+      "file": "S40_Extra_Congested.json",
+      "instance": "S40_Extra_Congested",
+      "satellites": 40,
+      "sha256": "28b0ff5697d0b3a9d3279fe0ee826584d2b958bab7d19c5ce1ab7662c3a9d9a9",
+      "tasks": 60
+    }
+  ],
+  "deadline_floor_primary_seconds": 1,
+  "outer_group": "satellite count; every stress and instance of the count held out",
+  "primary_metric": "completed-priority fraction",
+  "protocol_schema_version": 2,
+  "protocol_sha256": "43f0db03a7c806f4358920f39296cd882ef734878cf900a4e35a209292db93a8",
+  "random_forest_search_budget": 33,
+  "score_search_budget": 33,
+  "seed": 20261003,
+  "source_sha256": {
+    "requirements.txt": "945f6d73ba4fe7a6418b5d617d9f0083454c16c4403e15bafe7e6495ec99eb75",
+    "scripts/matched_scheduler.py": "0c87ea6135f917dc31b486d42459ef1c44cd0b922efc5a55b3dff932a40766f6",
+    "scripts/parameter_registry.py": "af6d8d36c239d9f7cd0f26d7861941517ae67994efd354ef8864af46d43eaba9",
+    "scripts/run_matched_evaluation.py": "4c3568a07dcc7b20a95886d204616669046b0bdc69f85e258f54f2a4be7f36dd",
+    "scripts/run_parameter_robustness.py": "226d85208ce3a16790042351c0883bc0482b14db96b10ca5fd6cd5941c328e03"
+  }
+}

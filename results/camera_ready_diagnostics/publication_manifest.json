@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "scope": "Scientific aggregate outputs, protocols and input fingerprints only.",
+  "excluded": [
+    "raw inputs",
+    "contact/observation tables",
+    "schedules",
+    "manuscripts",
+    "reviewer correspondence",
+    "host-specific run manifests"
+  ],
+  "completion_aggregation": "Primary percentages are equal-scenario means; pooled rates are separate diagnostics.",
+  "field_validation": "NOT_RUN",
+  "source_binding": "The enclosing Git commit and external release manifest identify the scientific code.",
+  "files": [
+    {
+      "path": "results/camera_ready_diagnostics/camera_ready_diagnostics.json",
+      "bytes": 3876,
+      "sha256": "a34ddad4f5822e4ccc42ad988121ee16a3284cf8d52cb74db4454547c9ba1685"
+    },
+    {
+      "path": "results/camera_ready_diagnostics/common_ledger_by_instance.csv",
+      "bytes": 561,
+      "sha256": "69077025a6f86d1f8a554112bcd4549b9e142fc67fd97ffcf396d326c8b1ed7a"
+    },
+    {
+      "path": "results/camera_ready_diagnostics/full_margin_mechanisms_by_instance.csv",
+      "bytes": 461,
+      "sha256": "fc270a8044e0466f41255319f19098f99617768950f93384e01466080b748218"
+    },
+    {
+      "path": "results/reviewer_revision/data_audit.json",
+      "bytes": 3197,
+      "sha256": "d898d1b7e10c1101da382d0cbb912932c8d1e769fbf21c0f6df066c1749a3207"
+    },
+    {
+      "path": "results/reviewer_revision/comparison_summary.csv",
+      "bytes": 4919,
+      "sha256": "82354d1d369205da51150ba61493c8af0b8376592158a6fb28528b02bf20450e"
+    },
+    {
+      "path": "results/reviewer_revision/paired_statistics.csv",
+      "bytes": 3053,
+      "sha256": "bb23aaad61c9b1ad7da8c977f424d4b9e73fb0fce412783769e40fc52923923f"
+    },
+    {
+      "path": "results/reviewer_revision/restricted_plan_optimum.csv",
+      "bytes": 1680,
+      "sha256": "149eba527a3739da19722bfd43bf51e0771adde2d93e5a1e08803263b3164dd7"
+    },
+    {
+      "path": "results/weight_calibration/summary.csv",
+      "bytes": 2906,
+      "sha256": "8be891e5b7826dad6e60d6aea9c95128b71b4547d26a8e7a649e0eac8acffe39"
+    },
+    {
+      "path": "results/weight_calibration/fold_weights.json",
+      "bytes": 1456,
+      "sha256": "081e439f89557269cdb8a1ed405512cd185bc9ad9a8a4ee4fd89a1068652196c"
+    },
+    {
+      "path": "results/weight_calibration/paired_group_statistics.csv",
+      "bytes": 813,
+      "sha256": "ad53e30bc6b36b544f9e850ea3ab301f4b536608a765728f0823a49454303060"
+    },
+    {
+      "path": "results/parameter_robustness_complete_2026-11-02/protocol.json",
+      "bytes": 39243,
+      "sha256": "657d20ecd88b933b665e20612e3f9a51eaec84ce15aaf9698ebe96548930f254"
+    },
+    {
+      "path": "results/parameter_robustness_complete_2026-11-02/score_fold_configs.json",
+      "bytes": 1696,
+      "sha256": "a75e659cc4f62e828598b8b16a9c78302c200f69a92811a980c250f004f9f3b0"
+    },
+    {
+      "path": "results/parameter_robustness_complete_2026-11-02/rf_fold_configs.json",
+      "bytes": 1546,
+      "sha256": "2f08f7333058fb28ab593eaae21bd38dd1219df93301ecc143a8aed0fe405ec0"
+    },
+    {
+      "path": "results/parameter_robustness_complete_2026-11-02/outer_method_summary.csv",
+      "bytes": 2545,
+      "sha256": "98980fd52260ecf876daa09080cfd9b5da7227472906776305d8317bdcae24ae"
+    },
+    {
+      "path": "results/parameter_robustness_complete_2026-11-02/paired_racs_rf_evidence.csv",
+      "bytes": 1376,
+      "sha256": "81a03149fbfd47bc3c7c6353320df409806b2ee02b798b217d36d6fd221f1317"
+    },
+    {
+      "path": "results/parameter_robustness_complete_2026-11-02/stress_factorial_summary.csv",
+      "bytes": 3572,
+      "sha256": "f2c56110f8cc75e0a363c1c2d8c0af40ef64af0b2d735011b1fbe3b5753c060f"
+    },
+    {
+      "path": "results/parameter_robustness_complete_2026-11-02/deadline_floor_summary.csv",
+      "bytes": 1197,
+      "sha256": "7fd1ca59f322266fc4491cfd09f235589d06e528b3366b8c89409752c2c97316"
+    },
+    {
+      "path": "results/parameter_robustness_complete_2026-11-02/priority_band_summary.csv",
+      "bytes": 256,
+      "sha256": "c9318354b5a8539cfeaf37867825f8b4df861eb0035171c618858c8b63271bee"
+    },
+    {
+      "path": "results/eos_bench_transfer_audit/protocol.json",
+      "bytes": 4485,
+      "sha256": "2541a13a58fe3ea9d57caf15b430e3196eaf910acb286e69e7f801df7dc52bed"
+    },
+    {
+      "path": "results/eos_bench_transfer_audit/comparison_summary.csv",
+      "bytes": 1193,
+      "sha256": "add01ca41c46a4def0150ca82ab49efe45b8875f096c970d8d576c0d4b04ca5c"
+    },
+    {
+      "path": "results/eos_bench_transfer_audit/paired_statistics.csv",
+      "bytes": 737,
+      "sha256": "3f11708d4961f8ab820c35eacdc394038f725129563efaefe1ba53177e0827cd"
+    }
+  ]
+}

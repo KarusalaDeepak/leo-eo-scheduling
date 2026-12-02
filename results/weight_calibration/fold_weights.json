@@ -1,0 +1,70 @@
+[
+  {
+    "heldout_satellites": 5,
+    "development_sizes": [
+      10,
+      20,
+      40
+    ],
+    "candidate": 6,
+    "weights": {
+      "margin": 0.03554565218316529,
+      "spread": 0.05582189396755972,
+      "congestion": 0.01386588504028293,
+      "risk": 0.3127594672666224,
+      "relay": 0.19010118281117863,
+      "delay": 0.3919059187311909
+    }
+  },
+  {
+    "heldout_satellites": 10,
+    "development_sizes": [
+      5,
+      20,
+      40
+    ],
+    "candidate": 6,
+    "weights": {
+      "margin": 0.03554565218316529,
+      "spread": 0.05582189396755972,
+      "congestion": 0.01386588504028293,
+      "risk": 0.3127594672666224,
+      "relay": 0.19010118281117863,
+      "delay": 0.3919059187311909
+    }
+  },
+  {
+    "heldout_satellites": 20,
+    "development_sizes": [
+      5,
+      10,
+      40
+    ],
+    "candidate": 6,
+    "weights": {
+      "margin": 0.03554565218316529,
+      "spread": 0.05582189396755972,
+      "congestion": 0.01386588504028293,
+      "risk": 0.3127594672666224,
+      "relay": 0.19010118281117863,
+      "delay": 0.3919059187311909
+    }
+  },
+  {
+    "heldout_satellites": 40,
+    "development_sizes": [
+      5,
+      10,
+      20
+    ],
+    "candidate": 1,
+    "weights": {
+      "margin": 0.16666666666666666,
+      "spread": 0.16666666666666666,
+      "congestion": 0.16666666666666666,
+      "risk": 0.16666666666666666,
+      "relay": 0.16666666666666666,
+      "delay": 0.16666666666666666
+    }
+  }
+]

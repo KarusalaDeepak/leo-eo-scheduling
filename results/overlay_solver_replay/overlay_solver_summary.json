@@ -1,0 +1,18 @@
+{
+  "total_blocks": 240,
+  "skipped": 0,
+  "statuses": {
+    "0": 240
+  },
+  "without_incumbent": 0,
+  "gap_count": 240,
+  "max_relative_gap": 0.0,
+  "archived_configurations_matched": 48,
+  "scipy": "1.11.1",
+  "python": "3.11.18",
+  "input_sha256": {
+    "eos_s1_overlay.json": "b67658446273f547e05ebef2ac64cf4ff179614680a4957048afb5c265eaa650",
+    "full_track_physics.json": "d0ce4c071098246c924f8f5ec987d787e1bd3ce701d6150db7e0e3cadb5529d9",
+    "full_track_regime_summary.csv": "975cab7ee618a1180c48cd682d153903c723be13c30e77b8bc8c0b26fe8fbef6"
+  }
+}

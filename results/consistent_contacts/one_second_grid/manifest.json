@@ -1,0 +1,26 @@
+{
+  "three": {
+    "step_seconds": 1,
+    "source": "Sats3_M100_T7d_cities_01.json",
+    "source_sha256": "e90bf31dadbf77b8c75333306f3936697be0c1350fda0a1b6f5b14c03ea2fb56",
+    "window_sha256": "8378de64995205a258e4ceaf69bbb65972cffb12337d217013ae7629ef93aabf",
+    "windows": {
+      "obs": 1005,
+      "s2g": 742,
+      "isl": 291
+    },
+    "distinct_captures_verified": 176
+  },
+  "twenty": {
+    "step_seconds": 1,
+    "source": "Scenario_S1_Sats20_M500_T0.5d_dist0.json",
+    "source_sha256": "1ee36edc00612eb2ef1bd67972e064b565cab813c0b6a5448818b118be5a2724",
+    "window_sha256": "6fa7fa4dfd2853b0bf4fa3227719fcf8a39fdf3989e34d66fe6400f53cc13f64",
+    "windows": {
+      "obs": 583,
+      "s2g": 342,
+      "isl": 134
+    },
+    "distinct_captures_verified": 141
+  }
+}

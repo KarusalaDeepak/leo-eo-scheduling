@@ -1,0 +1,11 @@
+stress,metric,comparison,independent_units,mean_delta,ci_low,ci_high,paired_sign_permutation_p,wins,ties,losses,p_holm
+base,completion,selected_racs minus selected_random_forest,9,0.005555555555555548,0.0,0.012962962962962954,0.5,2,7,0,1.0
+combined,completion,selected_racs minus selected_random_forest,9,0.00555555555555556,0.0,0.012962962962962978,0.5,2,7,0,1.0
+high_volume,completion,selected_racs minus selected_random_forest,9,0.003703703703703703,0.0,0.011111111111111108,1.0,1,8,0,1.0
+reduced_bandwidth,completion,selected_racs minus selected_random_forest,9,0.005555555555555548,0.0,0.012962962962962954,0.5,2,7,0,1.0
+tight_deadline,completion,selected_racs minus selected_random_forest,9,0.00555555555555556,0.0,0.01666666666666668,1.0,1,8,0,1.0
+base,reward,selected_racs minus selected_random_forest,9,0.005177109851906608,0.0,0.012725493416550345,0.5,2,7,0,1.0
+combined,reward,selected_racs minus selected_random_forest,9,0.002583422298869456,0.0,0.007072760121540616,0.5,2,7,0,1.0
+high_volume,reward,selected_racs minus selected_random_forest,9,0.0028058361391694784,0.0,0.008417508417508435,1.0,1,8,0,1.0
+reduced_bandwidth,reward,selected_racs minus selected_random_forest,9,0.005177109851906608,0.0,0.012725493416550345,0.5,2,7,0,1.0
+tight_deadline,reward,selected_racs minus selected_random_forest,9,0.0030487804878048808,0.0,0.009146341463414642,1.0,1,8,0,1.0
