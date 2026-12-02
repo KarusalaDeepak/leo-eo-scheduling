@@ -1,0 +1,26 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.cache/
+.mpl-cache/
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+
+# Third-party inputs, local replays, and manuscript files stay private.
+/data/
+/replay/
+/output/
+/revision/
+/IEEE_Access/
+/full_track/
+*.tex
+*.pdf
+*.zip
+*.tar.gz
+
+# Existing evidence is tracked explicitly; do not add new run outputs by default.
+/results/*
+/reservation/results/*

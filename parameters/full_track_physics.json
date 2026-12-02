@@ -1,0 +1,13 @@
+{
+  "slew_seconds": 20.0,
+  "s2g_capacity_factor": 0.80,
+  "isl_capacity_factor": 0.85,
+  "capture_energy_wh_per_second": 0.25,
+  "tx_energy_wh_per_gb": 25.0,
+  "relay_energy_wh_per_gb": 10.0,
+  "default_initial_soc_wh": 120.0,
+  "default_battery_capacity_wh": 120.0,
+  "solver_batch_size": 20,
+  "solver_time_limit_seconds": 1.0,
+  "provenance": "Controlled deterministic stress configuration; values are not claimed as universal spacecraft constants."
+}
