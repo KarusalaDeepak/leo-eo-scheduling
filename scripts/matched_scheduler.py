@@ -211,6 +211,29 @@ def direct_delivery(instance, sat, volume, ready, deadline, ledger, mode, single
         # Whole-window reservation is conservative and identical across policies.
         keys = ('sat:'+sat, 'gs:'+gs)
         guard = instance.get('downlink_guard_seconds')
+        if instance.get('whole_pass_with_setup', False):
+            # Reserve the entire pass while charging setup before transmission.
+            # This separates whole-pass granularity from the no-setup control.
+            factor = link_factor(instance, 's2g')
+            if b < ready or e > deadline or not available(local, keys, b, e):
+                continue
+            tx_seconds = max(0, int(e - b - guard))
+            usable = tx_seconds * rate * factor / 8
+            if usable <= 0 or (single and usable + 1e-9 < remaining):
+                continue
+            amount = min(remaining, usable)
+            finish = b + guard + max(1, math.ceil(8 * amount / (rate * factor) - 1e-12))
+            if finish > e:
+                continue
+            reserve(local, keys, b, e, records)
+            # Keep the reservation start in the delivery record so downstream
+            # capacity accounting subtracts setup exactly once.
+            chosen.append((sat, gs, b, finish, rate, amount))
+            events.append((sat, finish, -amount))
+            remaining -= amount
+            if remaining <= 1e-9:
+                return local, chosen, records, events
+            continue
         if guard is not None:
             factor = link_factor(instance, 's2g')
             token = (f'pass:{sat}:{gs}:{b}:{e}',)
@@ -436,7 +459,15 @@ def validate_schedule(instance, plans):
             for key in ('sat:'+sat,'sat:'+relay,'isl:'+':'.join(sorted((sat,relay)))):
                 expected_reservations.append((key,b,e))
         for sat,gs,b,e,rate,amount in p.deliveries:
-            if 'downlink_guard_seconds' in instance:
+            if instance.get('whole_pass_with_setup', False):
+                windows = [(wb,we) for g,wb,we,r in instance['downlinks'][sat]
+                           if g==gs and wb==b and b<e<=we and r==rate]
+                assert len(windows)==1, 'Whole-pass setup requires an unambiguous source pass'
+                wb,we = windows[0]
+                usable = e-b-instance['downlink_guard_seconds']
+                assert amount <= usable*rate*instance['raw']['physics']['s2g_capacity_factor']/8+1e-9
+                expected_reservations.extend([('sat:'+sat,wb,we),('gs:'+gs,wb,we)])
+            elif 'downlink_guard_seconds' in instance:
                 assert any(g==gs and wb<=b<e<=we and r==rate
                            for g,wb,we,r in instance['downlinks'][sat])
                 usable = e-b-instance['downlink_guard_seconds']
@@ -451,9 +482,11 @@ def validate_schedule(instance, plans):
                 assert (gs,b,e,rate) in instance['downlinks'][sat]
                 assert amount <= (e-b)*rate*link_factor(instance,'s2g')/8+1e-9
             assert amount > 0 and amount <= (e-b)*rate/8+1e-9 and e <= t['deadline']
-            ready_events.append((sat,b,-amount))
+            actual_start = b + instance.get('downlink_guard_seconds', 0)
+            ready_events.append((sat,actual_start,-amount))
             expected_events.append((sat,e,-amount))
-            expected_reservations.extend([('sat:'+sat,b,e),('gs:'+gs,b,e)])
+            if not instance.get('whole_pass_with_setup', False):
+                expected_reservations.extend([('sat:'+sat,b,e),('gs:'+gs,b,e)])
         assert p.completion == max(d[3] for d in p.deliveries)
         assert Counter(p.events)==Counter(expected_events)
         assert Counter(p.reservations)==Counter(expected_reservations)

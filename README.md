@@ -1,8 +1,13 @@
-# RACS: Reliability-Aware Congestion-Stressed Scheduling
+# Earth-observation scheduling diagnostics
 
-Research code for scheduling Earth-observation capture and delivery in low-Earth-orbit satellite networks. A request counts as complete only if all of its image data reach a ground station by its deadline.
+Research code for decomposing delivery flexibility, plan ranking, and reservation margins in low-Earth-orbit Earth-observation scheduling. A request counts as complete only if all of its image data reach a ground station by its deadline.
 
 **RACS** builds feasible plans that can deliver data directly, split delivery across ground contacts, or use a one-hop satellite relay. It ranks the plans with a fixed score in the relay experiments. **RACS-U** changes how much contact time and capacity a plan reserves when setup time, link rate, or contact end time is uncertain. The main RACS-U comparison holds the plan selector fixed so it measures the effect of the reserve, not of a different ranking rule.
+
+The package also provides a quantitative, isolated direct-route opportunity
+count used in the manuscript's delivery-flexibility analysis. See
+docs/direct_route_flexibility.md for its definition, limits, archived results,
+and reproduction commands. It is not a count of jointly schedulable plans.
 
 ## Contents
 
@@ -69,3 +74,75 @@ Table and figure numbers below refer to the IEEE Access manuscript. Use the save
 To redraw the seven data-driven figure files directly from the saved summaries, see [Plot saved results](docs/benchmark_reproduction.md#plot-saved-results). Figure 1 is a system schematic and Fig. 7 is a booking illustration in the manuscript, not experimental plots. The independent angle-validation audit is provided with the paper's contact-audit supplement; this repository does not include that audit package or the manuscript.
 
 The archived results come from controlled scenarios, not operational measurements. External inputs must be obtained from their providers. Raw or source-derived scenario files, per-request route traces from external inputs, and manuscript files are not included. Write replays to a fresh `replay/` directory so the saved results remain intact.
+
+## Literature-inspired comparisons and RACS rescue
+
+The repository includes a local CGS-inspired one-hop selector adapted from
+Lowe et al.'s published pickup-and-delivery decision principle, plus
+capture-first routing, a restricted nominal-rate MILP adaptation, and a static
+rate-only reserve. The local selector is not a re-implementation of Lowe et
+al.'s published discrete-event CGS system. This simulator reserves the full
+capture duration, whereas the published system models acquisition as a contact
+event. The Data Cycles and RHRS methods are also represented only by clearly
+scoped local adaptations. See [the comparison report](docs/cgs_racs_comparison.md)
+and the [routing](docs/literature_routing.md) and
+[reservation](docs/literature_reservations.md) protocols for exact method
+definitions, inputs, outputs and limitations.
+
+The new **RACS-rescue** variant preserves the original six-plan RACS decision
+whenever it finds a feasible plan. Only on rejection does it search additional
+pickup opportunities. Across six related profile/payload conditions on each of
+two archived geometries, RACS-rescue improved the original RACS in two 20-satellite
+high-payload cases, tied it in the other ten, and had no losses in completed
+requests or delivered priority. Against the matched CGS-inspired adaptation, it
+tied completion and priority in all 12 conditions and used fewer relay requests,
+but the CGS-inspired policy delivered earlier. These deterministic synthetic
+comparisons show an objective-specific relay-efficiency advantage, not universal
+superiority or statistical generalization. The saved summary also supports a
+derived ISL image-payload measure (GB): relayed-request count multiplied by
+the one-tile payload for that condition. This is not reserved ISL time, energy,
+or total network-resource use because per-link booked intervals are not saved.
+The archived rescue counters record 72 triggered searches, three feasible
+complete fallback plans and three rescued requests. Mean schedule-call runtime
+increased by 1.47 ms for the three-satellite cases and 1.12 ms for the
+twenty-satellite cases. These are run-specific timings, not portable guarantees.
+
+## Independent HiGHS MILP audit
+
+The repository includes an independent SciPy/HiGHS MILP selector over a frozen,
+incumbent-seeded candidate pool. It maximizes delivered priority, then
+completed-request count, with at-most-one-plan-per-request, exclusive resource
+reservations, and cumulative onboard-buffer constraints. The pool combines
+feasible plans generated along five deterministic selector trajectories with
+the complete RACS and RACS-rescue incumbent schedules. It is exact only over
+that finite pool, not over all possible schedules.
+
+Across the 12 archived geometry/profile/payload conditions, the MILP tied
+RACS-rescue on completion and delivered priority in all 12. Every run proved
+zero relative gap within the pool and none timed out. Solver-only time was
+1.89--4.93 ms. Full comparison-pipeline time was 347.5--1492.3 ms because it
+includes scenario preparation, incumbent generation, pool construction and
+the solve. The pool includes the rescue schedule, so these results show that
+the MILP found no better compatible selection among the generated candidates;
+they do not establish candidate completeness or an end-to-end speed advantage.
+See [the per-instance protocol and results](docs/independent_milp_baseline.md).
+
+Reproduce the comparison with the exact geometry files identified in that guide:
+
+```sh
+python scripts/run_independent_milp_comparison.py \
+  --geometry /path/to/three/geometry.json \
+  --geometry /path/to/twenty/geometry.json \
+  --out replay/independent_milp
+```
+
+Reproduce both geometry comparisons into new output directories:
+
+```sh
+python scripts/run_cgs_adaptation_comparison.py \
+  --geometry /path/to/consistent_contacts/twenty/geometry.json \
+  --volumes 0.01 1 3 --out replay/cgs_twenty
+python scripts/run_cgs_adaptation_comparison.py \
+  --geometry /path/to/consistent_contacts/three/geometry.json \
+  --volumes 0.01 1 3 --out replay/cgs_three
+```
