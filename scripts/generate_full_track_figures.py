@@ -59,13 +59,14 @@ def plot_batch_tradeoff(frame, output: Path):
     grouped = frame.groupby("batch_size", as_index=False).agg(
         runtime_ms=("runtime_ms", "mean"), priority_reward=("priority_reward", "mean")
     )
-    fig, axes = plt.subplots(1, 2, figsize=(4.2, 2.35), constrained_layout=True)
+    fig, axes = plt.subplots(1, 2, figsize=(5.6, 2.35), constrained_layout=True)
     axes[0].plot(grouped.batch_size, grouped.runtime_ms, "o-", color="#0072B2")
     axes[1].plot(grouped.batch_size, grouped.priority_reward, "s--", color="#B24800")
     axes[0].set(ylabel="Solver time (ms)", ylim=(0, 8))
     axes[1].set(ylabel="Priority points", ylim=(490, 580))
     for ax in axes:
         ax.set(xlabel="Requests per block", xticks=grouped.batch_size)
+        ax.set_xlim(grouped.batch_size.min() - 3, grouped.batch_size.max() + 5)
         ax.grid(alpha=0.25)
     fig.savefig(output / "figure3_batch_runtime_tradeoff.pdf")
     plt.close(fig)
@@ -81,19 +82,19 @@ def plot_urgent(frame, output: Path):
         priority_reward=("priority_reward", "mean")
     )
     # Plot the two policies discussed in the text; the results table covers all seven.
-    fig, axes = plt.subplots(1, 2, figsize=(4.4, 2.6), sharey=True, layout="constrained")
+    fig, axes = plt.subplots(1, 2, figsize=(5.6, 2.6), sharey=True, layout="constrained")
     for policy, label, style in [("batch_racs", "Batch MILP (priority only)", "o-"),
                                  ("multi_path_earliest", "Multi-path Earliest", "s--")]:
         subset = grouped[grouped.policy == policy]
         for axis, metric in zip(axes, ("urgent_completion", "ordinary_completion")):
             axis.plot(subset.urgent_fraction * 100, subset[metric] * 100, style, label=label)
     for axis, title in zip(axes, ("(a) Priority 10", "(b) Priority below 10")):
-        axis.set(xticks=[0, 10], xticklabels=["0%", "10%"], xlim=(-1, 11), ylim=(0, 100),
+        axis.set(xticks=[0, 10], xticklabels=["0", "10"], xlim=(-3, 13), ylim=(0, 100),
                  yticks=[0, 25, 50, 75, 100], title=title)
         axis.grid(alpha=0.25)
     axes[0].set_ylabel("Requests delivered (%)")
     axes[0].legend(loc="lower left", fontsize=7, frameon=False)
-    fig.supxlabel("Share of requests modified", fontsize=10)
+    fig.supxlabel("Requests modified (%)", fontsize=10)
     fig.savefig(output / "figure4_urgent_arrival_stress.pdf")
     plt.close(fig)
 
