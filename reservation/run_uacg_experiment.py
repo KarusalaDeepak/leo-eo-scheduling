@@ -53,10 +53,14 @@ def contact_draws(trials, contact, uncertainty):
     direction, source, destination, begin, end = contact
     endpoints = tuple(sorted((source,destination))) if direction == 'isl' else (source,destination)
     key = direction, endpoints, begin, end
+    endpoint = (direction, destination) if direction == 's2g' else (direction, source)
+    # Independent mode preserves the original keyed draws. The shared-endpoint
+    # mode keeps uniform marginals but correlates contacts at one terminal.
+    draw = lambda quantity: trials.severity(key, endpoint, quantity)
     return (
-        1 + uncertainty.rate_fraction*(2*trials.draw(('rate',key))-1),
-        end - (end-begin)*uncertainty.end_loss*trials.draw(('end',key)),
-        uncertainty.setup_seconds*(2*trials.draw(('setup',key))-1),
+        1 + uncertainty.rate_fraction*(2*draw('rate')-1),
+        end - (end-begin)*uncertainty.end_loss*draw('end'),
+        uncertainty.setup_seconds*(2*draw('setup')-1),
     )
 
 

@@ -1,0 +1,25 @@
+case,density,contact_mix,workload_tasks,candidate_plans,tasks_with_candidates,solver_status,solver_message,solver_success,solver_runtime_ms,planning_ms,mip_gap,mip_dual_bound,mip_node_count,nominal_priority,budget_seconds,reserved_seconds
+600,40,regular,40,107,38,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,3.2685830374248326,57.72987497039139,0.0,-184.0,1.0,184.0,1700,1204.0
+601,40,regular,40,151,39,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,4.631875024642795,51.54941597720608,0.0,-211.9999999999999,1.0,212.0,1700,1358.0
+602,40,regular,40,127,39,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,4.908042028546333,55.60670897830278,0.0,-204.0,1.0,204.0,1700,1367.0
+603,40,regular,40,128,40,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,5.200584011618048,57.769917009864,0.0,-197.0,1.0,197.0,1700,1240.0
+604,40,regular,40,144,40,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,2.651332993991673,46.24220897676423,0.0,-209.0,1.0,209.0,1700,1278.0
+605,40,regular,40,117,39,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,2.9470830340869725,42.84945799736306,0.0,-211.0,1.0,211.0,1700,1371.0
+610,40,sparse,40,76,34,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,3.1180839869193733,39.625999983400106,0.0,-175.0,1.0,175.0,1169,890.0
+611,40,sparse,40,83,33,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,1.7693749978207052,26.47441701265052,0.0,-175.00000000000003,1.0,175.0,1169,966.0
+612,40,sparse,40,84,30,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,1.795042015146464,33.20445801364258,0.0,-146.0,1.0,146.0,1169,1031.0
+613,40,sparse,40,81,32,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,1.6742920270189643,30.86141700623557,0.0,-168.0,1.0,168.0,1169,1089.0
+614,40,sparse,40,80,37,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,1.7661669990047812,27.055167010985315,0.0,-176.0,1.0,176.0,1169,972.0
+615,40,sparse,40,70,32,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,1.4290830004028976,29.088374983984977,0.0,-140.0,1.0,140.0,1169,925.0
+620,80,regular,80,274,76,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,5.973750026896596,82.02745800372213,0.0,-359.0,1.0,359.0,2782,2178.0
+621,80,regular,80,268,76,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,12.118332961108536,84.82379198540002,0.0,-366.0,1.0,366.0,2782,2396.0
+622,80,regular,80,259,77,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,5.311124958097935,80.6499170139432,0.0,-390.0,1.0,390.0,2782,2071.0
+623,80,regular,80,252,77,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,12.79054197948426,86.96391602279618,0.0,-366.0,1.0,366.0,2782,2097.0
+624,80,regular,80,250,78,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,6.51212502270937,84.22670798609033,0.0,-377.0,1.0,377.0,2782,2347.0
+625,80,regular,80,238,73,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,6.431207992136478,83.0013329978101,0.0,-351.0,1.0,351.0,2782,1726.0
+630,80,sparse,80,175,73,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,3.906541969627142,57.209040969610214,0.0,-335.0,1.0,335.0,2422,1654.0
+631,80,sparse,80,190,77,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,3.4779589623212814,67.93508300324902,0.0,-370.0,1.0,370.0,2422,1780.0
+632,80,sparse,80,193,72,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,4.735667025670409,67.79766699764878,0.0,-273.0,1.0,273.0,2422,1516.0
+633,80,sparse,80,205,75,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,5.122458969708532,79.67183302389458,0.0,-350.0,1.0,350.0,2422,1965.0
+634,80,sparse,80,196,68,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,5.123958981130272,68.2866660063155,0.0,-325.0,1.0,325.0,2422,1922.0
+635,80,sparse,80,166,73,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,4.170999978668988,61.81008298881352,0.0,-322.0,1.0,322.0,2422,2151.0

@@ -76,6 +76,14 @@ class ContactGraphSchedulingAdaptation(unittest.TestCase):
                          rescue_stats["delivered_priority"])
         self.assertEqual(rescue_stats["rescue_searches"], 0)
 
+    def test_fewest_relays_rescue_uses_same_fallback_trigger(self):
+        instance, _ = fixture()
+        with patch.object(m, "candidate_plans", return_value=[]):
+            states, stats = cgs.schedule(instance, "fewest_relays_rescue")
+        self.assertEqual(stats["completed"], 1)
+        self.assertEqual(stats["rescued_requests"], 1)
+        self.assertTrue(stats["validated"])
+
     def test_rescue_mode_recovers_when_six_template_generator_returns_none(self):
         instance, _ = fixture()
         with patch.object(m, "candidate_plans", return_value=[]):

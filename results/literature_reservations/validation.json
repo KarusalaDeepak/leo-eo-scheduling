@@ -1,0 +1,49 @@
+{
+  "held_out_rows": 360,
+  "development_rows": 80,
+  "unique_held_out_keys": 360,
+  "all_caps_respected": true,
+  "zero_nominal_margins": true,
+  "rate_setup_end_zero": true,
+  "source_sha256_matches_frozen": true,
+  "archived_replay_exact_rows": 144,
+  "full_workload_milps": 24,
+  "optimal_status_zero_gap": 24,
+  "portable_command": "python reservation/run_literature_reservation_comparison.py --workers 4 --out <fresh-output>",
+  "no_subdirectories": true,
+  "original_completion_artifact_hashes_match": true,
+  "reservation_tests": 15,
+  "repository_tests": 107,
+  "accepted_run_comparisons": [
+    {
+      "file": "development_workloads.csv",
+      "rows_checked": 80,
+      "exact_except_runtime": true,
+      "differences": []
+    },
+    {
+      "file": "development_rate_summary.csv",
+      "rows_checked": 5,
+      "exact_except_runtime": true,
+      "differences": []
+    },
+    {
+      "file": "held_out_workloads.csv",
+      "rows_checked": 360,
+      "exact_except_runtime": true,
+      "differences": []
+    },
+    {
+      "file": "held_out_summary.csv",
+      "rows_checked": 72,
+      "exact_except_runtime": true,
+      "differences": []
+    },
+    {
+      "file": "held_out_pairs.csv",
+      "rows_checked": 288,
+      "exact_except_runtime": true,
+      "differences": []
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "completed_at_utc": "2026-12-09T10:57:58.557167+00:00",
+  "source_hashes_unchanged": true,
+  "archive_replay_exact": true,
+  "output_sha256": {
+    "solver_diagnostics.csv": "a852b74d672ca53664892da3601e2f60e84405fbf6ff30a146fed2786ab0d696",
+    "preregistered_protocol.json": "cc9a24432c7156968df05c2dc816a01d2523cf365f680ed9ffdeaad6e467d1ef",
+    "development_rate_summary.csv": "cef135c9f087197456cbec6f9e47da40c7c97d19f7cd40defae9d59bd9724611",
+    "development_workloads.csv": "68908d39e4e5f8df723cfd96ea8692974dc44873e3d682ca4bbb1599a988a354",
+    "frozen_protocol.json": "aee3e976bd05f23e290fd5a6929041f37781189ff7aa69bc870d2e5f1052cc64",
+    "held_out_workloads.csv": "920bf8f0f4fdd62f7cbadf7474a07096ec7e79be3a6bfa5a306239e918ec1b42",
+    "archive_replay_check.json": "8784ed380e88cfed7268aef9d3b39b9b4d257ff6797b83c7dc986ae785a11f8c",
+    "held_out_pairs.csv": "afd894ba15e1ae9565e4cd64bd7d03ca97a4d335cbf0b8d1f7b1525111131d21",
+    "held_out_summary.csv": "f0ae704f4d36d63e0aa1e2cef375850908fe2ee8e72a5bb47982d8ed18340cf3"
+  }
+}

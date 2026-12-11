@@ -9,6 +9,15 @@ count used in the manuscript's delivery-flexibility analysis. See
 docs/direct_route_flexibility.md for its definition, limits, archived results,
 and reproduction commands. It is not a count of jointly schedulable plans.
 
+The [relay-necessity audit](docs/relay_necessity_audit.md) separately labels
+requests that cannot reach ground directly and checks whether a scheduler
+used a relay when a generated direct candidate was available. Its isolated
+route labels and schedule-level reasons must not be conflated.
+
+The [four-factor decomposition](docs/factorial_decomposition.md) provides a
+separate, exploratory comparison of plan generation, ranking, commitment, and
+reservation on 30 seeded synthetic workloads with frozen candidate pools.
+
 ## Contents
 
 | Location | Purpose |
@@ -62,14 +71,16 @@ The tests and manifest check do not need external data.
 
 ## Reproduce the paper results
 
-Table and figure numbers below refer to the IEEE Access manuscript. Use the saved summaries to inspect results or redraw figures without rerunning the scheduler. For a fresh run, use the indicated inputs and compare the new outputs with the archived evidence.
+Use the saved summaries to inspect results or redraw figures without rerunning the scheduler. For a fresh run, use the indicated inputs and compare the new outputs with the archived evidence. The experiment names below remain stable if manuscript table numbers change.
 
-| Paper result | How to reproduce it | Inputs for a fresh run |
+| Experiment | How to reproduce it | Inputs for a fresh run |
 | --- | --- | --- |
-| Table 4 and Figs. 2–5: station count, relay availability, batch size, and later arrivals | [Station and batch experiments](docs/benchmark_reproduction.md#ground-station-and-batch-solver-overlay) | The 20-satellite EOS-Bench JSON identified in the guide |
-| Tables 5–10 and Fig. 6: direct-delivery bounds, camera width, setup time, and selector comparison | [Contact geometry and relay experiments](docs/contact_geometry.md) | The 3- and 20-satellite EOS-Bench JSONs identified in the guide |
-| Tables 11–13: reserve sensitivity, booking cost, and equal-budget test | [RACS-U reserve experiments](reservation/README.md) | None; generated workloads |
-| Tables 14–15 and Fig. 8: retained benchmark comparison and diagnostic | [Legacy benchmark experiments](docs/benchmark_reproduction.md#legacy-dataport-comparison) | The nine IEEE DataPort JSONs identified by their saved hashes |
+| Station count, relay availability, batch size and later arrivals | [Station and batch experiments](docs/benchmark_reproduction.md#ground-station-and-batch-solver-overlay) | The 20-satellite EOS-Bench JSON identified in the guide |
+| Direct-delivery bounds, camera width, setup time and selector comparison | [Contact geometry and relay experiments](docs/contact_geometry.md) | The 3- and 20-satellite EOS-Bench JSONs identified in the guide |
+| Separately seeded relay-necessity replications | [Relay-necessity audit](docs/relay_necessity_audit.md#separately-seeded-synthetic-geometry-workloads) | The 20-satellite EOS-Bench JSON identified in the guide |
+| Reserve sensitivity, reserved contact time and matched-limit tests | [RACS-U reserve experiments](reservation/README.md) | None; generated workloads |
+| Retained benchmark comparison and diagnostic | [Legacy benchmark experiments](docs/benchmark_reproduction.md#legacy-dataport-comparison) | The nine IEEE DataPort JSONs identified by their saved hashes |
+| Restricted contact-option MILP | [Independent option-generation comparison](docs/contact_option_milp.md) | The 20-satellite EOS-Bench JSON identified in the guide |
 
 To redraw the seven data-driven figure files directly from the saved summaries, see [Plot saved results](docs/benchmark_reproduction.md#plot-saved-results). Figure 1 is a system schematic and Fig. 7 is a booking illustration in the manuscript, not experimental plots. The independent angle-validation audit is provided with the paper's contact-audit supplement; this repository does not include that audit package or the manuscript.
 
@@ -107,7 +118,7 @@ complete fallback plans and three rescued requests. Mean schedule-call runtime
 increased by 1.47 ms for the three-satellite cases and 1.12 ms for the
 twenty-satellite cases. These are run-specific timings, not portable guarantees.
 
-## Independent HiGHS MILP audit
+## Fixed-pool HiGHS MILP audit
 
 The repository includes an independent SciPy/HiGHS MILP selector over a frozen,
 incumbent-seeded candidate pool. It maximizes delivered priority, then
@@ -146,3 +157,6 @@ python scripts/run_cgs_adaptation_comparison.py \
   --geometry /path/to/consistent_contacts/three/geometry.json \
   --volumes 0.01 1 3 --out replay/cgs_three
 ```
+## Additional diagnostic experiments
+
+The [profile-informed contact-time sweep](reservation/results/profile_budget_sweep_20261211/REPORT.md) tests RACS-U against fixed margins tuned with the same declared stress information at three limits on reserved link time. The [correlated-stress replay](reservation/results/correlated_stress_20261211/REPORT.md) tests endpoint-shared errors and stress misspecification. The [score/resource diagnostic](docs/score_resource_diagnostic.md) measures RACS score-term variation and a resource-use penalty on fixed candidate pools; its provider-derived per-task traces remain local. These are paired diagnostics, not evidence of operational reliability or generalization beyond the tested geometries. The profile and correlated-stress summaries are generated from synthetic workloads.

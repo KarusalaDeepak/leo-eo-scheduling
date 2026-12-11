@@ -1,0 +1,323 @@
+{
+  "seed": 20261205,
+  "draws": 500,
+  "bootstraps": 10000,
+  "cap_multipliers": [
+    0.75,
+    1.0,
+    1.25
+  ],
+  "base_caps": {
+    "40_regular": 1700,
+    "40_sparse": 1169,
+    "80_regular": 2782,
+    "80_sparse": 2422
+  },
+  "development": [
+    [
+      500,
+      40,
+      "regular"
+    ],
+    [
+      501,
+      40,
+      "regular"
+    ],
+    [
+      502,
+      40,
+      "regular"
+    ],
+    [
+      503,
+      40,
+      "regular"
+    ],
+    [
+      510,
+      40,
+      "sparse"
+    ],
+    [
+      511,
+      40,
+      "sparse"
+    ],
+    [
+      512,
+      40,
+      "sparse"
+    ],
+    [
+      513,
+      40,
+      "sparse"
+    ],
+    [
+      520,
+      80,
+      "regular"
+    ],
+    [
+      521,
+      80,
+      "regular"
+    ],
+    [
+      522,
+      80,
+      "regular"
+    ],
+    [
+      523,
+      80,
+      "regular"
+    ],
+    [
+      530,
+      80,
+      "sparse"
+    ],
+    [
+      531,
+      80,
+      "sparse"
+    ],
+    [
+      532,
+      80,
+      "sparse"
+    ],
+    [
+      533,
+      80,
+      "sparse"
+    ]
+  ],
+  "test": [
+    [
+      600,
+      40,
+      "regular"
+    ],
+    [
+      601,
+      40,
+      "regular"
+    ],
+    [
+      602,
+      40,
+      "regular"
+    ],
+    [
+      603,
+      40,
+      "regular"
+    ],
+    [
+      604,
+      40,
+      "regular"
+    ],
+    [
+      605,
+      40,
+      "regular"
+    ],
+    [
+      610,
+      40,
+      "sparse"
+    ],
+    [
+      611,
+      40,
+      "sparse"
+    ],
+    [
+      612,
+      40,
+      "sparse"
+    ],
+    [
+      613,
+      40,
+      "sparse"
+    ],
+    [
+      614,
+      40,
+      "sparse"
+    ],
+    [
+      615,
+      40,
+      "sparse"
+    ],
+    [
+      620,
+      80,
+      "regular"
+    ],
+    [
+      621,
+      80,
+      "regular"
+    ],
+    [
+      622,
+      80,
+      "regular"
+    ],
+    [
+      623,
+      80,
+      "regular"
+    ],
+    [
+      624,
+      80,
+      "regular"
+    ],
+    [
+      625,
+      80,
+      "regular"
+    ],
+    [
+      630,
+      80,
+      "sparse"
+    ],
+    [
+      631,
+      80,
+      "sparse"
+    ],
+    [
+      632,
+      80,
+      "sparse"
+    ],
+    [
+      633,
+      80,
+      "sparse"
+    ],
+    [
+      634,
+      80,
+      "sparse"
+    ],
+    [
+      635,
+      80,
+      "sparse"
+    ]
+  ],
+  "stress": {
+    "low": {
+      "setup_seconds": 1.0,
+      "rate_fraction": 0.05,
+      "end_loss": 0.01
+    },
+    "moderate": {
+      "setup_seconds": 2.0,
+      "rate_fraction": 0.1,
+      "end_loss": 0.03
+    },
+    "high": {
+      "setup_seconds": 4.0,
+      "rate_fraction": 0.2,
+      "end_loss": 0.05
+    }
+  },
+  "fixed_grid": [
+    {
+      "rate_loss": 0.0,
+      "end_loss": 0.0,
+      "setup_seconds": 0
+    },
+    {
+      "rate_loss": 0.1,
+      "end_loss": 0.03,
+      "setup_seconds": 2
+    },
+    {
+      "rate_loss": 0.04000000000000001,
+      "end_loss": 0.009000000000000001,
+      "setup_seconds": 1
+    },
+    {
+      "rate_loss": 0.045,
+      "end_loss": 0.0095,
+      "setup_seconds": 1
+    },
+    {
+      "rate_loss": 0.049,
+      "end_loss": 0.0099,
+      "setup_seconds": 1
+    },
+    {
+      "rate_loss": 0.08000000000000002,
+      "end_loss": 0.027,
+      "setup_seconds": 2
+    },
+    {
+      "rate_loss": 0.09,
+      "end_loss": 0.028499999999999998,
+      "setup_seconds": 2
+    },
+    {
+      "rate_loss": 0.098,
+      "end_loss": 0.029699999999999997,
+      "setup_seconds": 2
+    },
+    {
+      "rate_loss": 0.16000000000000003,
+      "end_loss": 0.045000000000000005,
+      "setup_seconds": 4
+    },
+    {
+      "rate_loss": 0.18,
+      "end_loss": 0.0475,
+      "setup_seconds": 4
+    },
+    {
+      "rate_loss": 0.196,
+      "end_loss": 0.0495,
+      "setup_seconds": 4
+    },
+    {
+      "rate_loss": 0.16,
+      "end_loss": 0.04,
+      "setup_seconds": 4
+    }
+  ],
+  "selected": {
+    "0.75": {
+      "low": 2,
+      "moderate": 6,
+      "high": 11,
+      "pooled": 7
+    },
+    "1.0": {
+      "low": 4,
+      "moderate": 6,
+      "high": 11,
+      "pooled": 11
+    },
+    "1.25": {
+      "low": 3,
+      "moderate": 6,
+      "high": 11,
+      "pooled": 11
+    }
+  },
+  "selector": "fewest_relays",
+  "booking": "shared",
+  "guard_seconds": 10,
+  "note": "Same maximum cap, not equal realized booking."
+}

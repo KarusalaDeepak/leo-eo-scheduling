@@ -1,0 +1,429 @@
+{
+  "protocol_version": 1,
+  "frozen_at_utc": "2026-12-09T10:57:47.994860+00:00",
+  "frozen_configuration": {
+    "seed": 20261205,
+    "draws": 500,
+    "bootstraps": 10000,
+    "primary_stress": "high",
+    "selector": "fewest_relays",
+    "booking": "shared",
+    "development": [
+      [
+        500,
+        40,
+        "regular"
+      ],
+      [
+        501,
+        40,
+        "regular"
+      ],
+      [
+        502,
+        40,
+        "regular"
+      ],
+      [
+        503,
+        40,
+        "regular"
+      ],
+      [
+        510,
+        40,
+        "sparse"
+      ],
+      [
+        511,
+        40,
+        "sparse"
+      ],
+      [
+        512,
+        40,
+        "sparse"
+      ],
+      [
+        513,
+        40,
+        "sparse"
+      ],
+      [
+        520,
+        80,
+        "regular"
+      ],
+      [
+        521,
+        80,
+        "regular"
+      ],
+      [
+        522,
+        80,
+        "regular"
+      ],
+      [
+        523,
+        80,
+        "regular"
+      ],
+      [
+        530,
+        80,
+        "sparse"
+      ],
+      [
+        531,
+        80,
+        "sparse"
+      ],
+      [
+        532,
+        80,
+        "sparse"
+      ],
+      [
+        533,
+        80,
+        "sparse"
+      ]
+    ],
+    "test": [
+      [
+        600,
+        40,
+        "regular"
+      ],
+      [
+        601,
+        40,
+        "regular"
+      ],
+      [
+        602,
+        40,
+        "regular"
+      ],
+      [
+        603,
+        40,
+        "regular"
+      ],
+      [
+        604,
+        40,
+        "regular"
+      ],
+      [
+        605,
+        40,
+        "regular"
+      ],
+      [
+        610,
+        40,
+        "sparse"
+      ],
+      [
+        611,
+        40,
+        "sparse"
+      ],
+      [
+        612,
+        40,
+        "sparse"
+      ],
+      [
+        613,
+        40,
+        "sparse"
+      ],
+      [
+        614,
+        40,
+        "sparse"
+      ],
+      [
+        615,
+        40,
+        "sparse"
+      ],
+      [
+        620,
+        80,
+        "regular"
+      ],
+      [
+        621,
+        80,
+        "regular"
+      ],
+      [
+        622,
+        80,
+        "regular"
+      ],
+      [
+        623,
+        80,
+        "regular"
+      ],
+      [
+        624,
+        80,
+        "regular"
+      ],
+      [
+        625,
+        80,
+        "regular"
+      ],
+      [
+        630,
+        80,
+        "sparse"
+      ],
+      [
+        631,
+        80,
+        "sparse"
+      ],
+      [
+        632,
+        80,
+        "sparse"
+      ],
+      [
+        633,
+        80,
+        "sparse"
+      ],
+      [
+        634,
+        80,
+        "sparse"
+      ],
+      [
+        635,
+        80,
+        "sparse"
+      ]
+    ],
+    "stress": {
+      "low": {
+        "setup_seconds": 1.0,
+        "rate_fraction": 0.05,
+        "end_loss": 0.01
+      },
+      "moderate": {
+        "setup_seconds": 2.0,
+        "rate_fraction": 0.1,
+        "end_loss": 0.03
+      },
+      "high": {
+        "setup_seconds": 4.0,
+        "rate_fraction": 0.2,
+        "end_loss": 0.05
+      }
+    },
+    "development_uncapped_q95_seconds": {
+      "500": 1565,
+      "501": 1848,
+      "502": 1626,
+      "503": 1763,
+      "510": 1136,
+      "511": 1066,
+      "512": 1255,
+      "513": 1220,
+      "520": 2771,
+      "521": 2843,
+      "522": 2918,
+      "523": 2596,
+      "530": 1808,
+      "531": 2597,
+      "532": 2742,
+      "533": 2542
+    },
+    "common_caps_seconds": {
+      "40_regular": 1700,
+      "40_sparse": 1169,
+      "80_regular": 2782,
+      "80_sparse": 2422
+    },
+    "fixed_selected": {
+      "method": "fixed_051",
+      "rate_loss": 0.16,
+      "end_loss": 0.04,
+      "setup_seconds": 4,
+      "on_time_fraction": 0.7701140625,
+      "reserved_seconds": 1935.0625
+    },
+    "racs_u": {
+      "low": {
+        "rate_loss": 0.045,
+        "end_loss": 0.0095,
+        "setup_seconds": 1
+      },
+      "moderate": {
+        "rate_loss": 0.09,
+        "end_loss": 0.028499999999999998,
+        "setup_seconds": 2
+      },
+      "high": {
+        "rate_loss": 0.18,
+        "end_loss": 0.0475,
+        "setup_seconds": 4
+      }
+    },
+    "source_sha256": {
+      "run_matched_booking_budget.py": "b2da982d0e263055e04f5f9ead41bf84f53e01694df5631a9f7dfb4a9f251ab4",
+      "full_track_physics.json": "d0ce4c071098246c924f8f5ec987d787e1bd3ce701d6150db7e0e3cadb5529d9",
+      "matched_scheduler.py": "5381448b2d7c11678b9e9c555efead8c36b86e249d81c75561fb85aa9c48ba97",
+      "rolling_horizon_batch_scheduler.py": "a17425dcb8ceb827d852169cd9ed1392e02c5d32901fab296229be4e06e1c081",
+      "run_full_track_regime_sweep.py": "46076d31b46d2e817ab83455aae594a25156c2aa2708d5446c5d1613a7478b0d",
+      "parameter_registry.py": "9fa29190bf82cbf1905be5327d5640d0689b2a7bca79fe642820ddebac2363c3",
+      "run_reserve_sensitivity.py": "8e415701cb94ac5425d50749a8c4fcc7674aead4c72a8a78b8b5f02ef695813c",
+      "run_uacg_experiment.py": "8ba77dcf9d7c9779b64d28925d4c4ff2ad3ec3dce65e751aa8ae70e7a4363f9e",
+      "run_matched_generator.py": "48eb37d7fd1d92ad015e1f5e23bda323c0dc16765ab33f3ac0db1912a335f079",
+      "run_reliability_pilot.py": "fef27623148f7c0cbb313602ec900ae8c3701f27c4939ecbdb1b2a9d720fa97c"
+    },
+    "versions": {
+      "python": "3.11.18",
+      "numpy": "1.24.3",
+      "scipy": "1.11.1"
+    }
+  },
+  "fixed_policy_provenance": "historical development selection; grid not rerun",
+  "historical_hash_mismatches": {
+    "matched_scheduler.py": {
+      "current": "e2ceeeaa0cbc8824090a4a065583c3f95e2d886b81363a58366442cc0cc4eeb6",
+      "historical": "5381448b2d7c11678b9e9c555efead8c36b86e249d81c75561fb85aa9c48ba97"
+    },
+    "run_reserve_sensitivity.py": {
+      "current": "a98fa1e7a19ee8b85c104edea43f9b47c6c60a135a459e2634896a32fe58be23",
+      "historical": "8e415701cb94ac5425d50749a8c4fcc7674aead4c72a8a78b8b5f02ef695813c"
+    },
+    "run_uacg_experiment.py": {
+      "current": "bd16e0ff507bf351cf5009632742c7f9bafacce56408de6249171add50bf65e0",
+      "historical": "8ba77dcf9d7c9779b64d28925d4c4ff2ad3ec3dce65e751aa8ae70e7a4363f9e"
+    },
+    "run_matched_generator.py": {
+      "current": "e2267f6bae181549d166bc3b41b586a6a81395abccdec54732434e33ac4c80ac",
+      "historical": "48eb37d7fd1d92ad015e1f5e23bda323c0dc16765ab33f3ac0db1912a335f079"
+    },
+    "run_reliability_pilot.py": {
+      "current": "476e7251d8435d815246548fa4e154080a5697e4efecee1f118f0c08562745d7",
+      "historical": "fef27623148f7c0cbb313602ec900ae8c3701f27c4939ecbdb1b2a9d720fa97c"
+    }
+  },
+  "source_sha256": {
+    "run_matched_booking_budget.py": "b2da982d0e263055e04f5f9ead41bf84f53e01694df5631a9f7dfb4a9f251ab4",
+    "full_track_physics.json": "d0ce4c071098246c924f8f5ec987d787e1bd3ce701d6150db7e0e3cadb5529d9",
+    "matched_scheduler.py": "e2ceeeaa0cbc8824090a4a065583c3f95e2d886b81363a58366442cc0cc4eeb6",
+    "rolling_horizon_batch_scheduler.py": "a17425dcb8ceb827d852169cd9ed1392e02c5d32901fab296229be4e06e1c081",
+    "run_full_track_regime_sweep.py": "46076d31b46d2e817ab83455aae594a25156c2aa2708d5446c5d1613a7478b0d",
+    "parameter_registry.py": "9fa29190bf82cbf1905be5327d5640d0689b2a7bca79fe642820ddebac2363c3",
+    "run_reserve_sensitivity.py": "a98fa1e7a19ee8b85c104edea43f9b47c6c60a135a459e2634896a32fe58be23",
+    "run_uacg_experiment.py": "bd16e0ff507bf351cf5009632742c7f9bafacce56408de6249171add50bf65e0",
+    "run_matched_generator.py": "e2267f6bae181549d166bc3b41b586a6a81395abccdec54732434e33ac4c80ac",
+    "run_reliability_pilot.py": "476e7251d8435d815246548fa4e154080a5697e4efecee1f118f0c08562745d7",
+    "run_literature_reservation_comparison.py": "39cd46a90e39782b88c88f20b5d3503399f648800773c1f6a9ee87ecdd348edc",
+    "test_literature_reservation_comparison.py": "f840d6b6c1e3b4cc682174d0917b38f0eab103897aee3fcbf7477ee76932249f"
+  },
+  "supplement_comparison": {
+    "matched_scheduler.py": {
+      "available": true,
+      "current_sha256": "e2ceeeaa0cbc8824090a4a065583c3f95e2d886b81363a58366442cc0cc4eeb6",
+      "supplement_sha256": "e2ceeeaa0cbc8824090a4a065583c3f95e2d886b81363a58366442cc0cc4eeb6",
+      "identical": true,
+      "equal_after_path_and_trailing_whitespace": true
+    },
+    "run_matched_booking_budget.py": {
+      "available": true,
+      "current_sha256": "b2da982d0e263055e04f5f9ead41bf84f53e01694df5631a9f7dfb4a9f251ab4",
+      "supplement_sha256": "b2da982d0e263055e04f5f9ead41bf84f53e01694df5631a9f7dfb4a9f251ab4",
+      "identical": true,
+      "equal_after_path_and_trailing_whitespace": true
+    },
+    "run_matched_generator.py": {
+      "available": true,
+      "current_sha256": "e2267f6bae181549d166bc3b41b586a6a81395abccdec54732434e33ac4c80ac",
+      "supplement_sha256": "48eb37d7fd1d92ad015e1f5e23bda323c0dc16765ab33f3ac0db1912a335f079",
+      "identical": false,
+      "equal_after_path_and_trailing_whitespace": true
+    },
+    "run_reliability_pilot.py": {
+      "available": true,
+      "current_sha256": "476e7251d8435d815246548fa4e154080a5697e4efecee1f118f0c08562745d7",
+      "supplement_sha256": "fef27623148f7c0cbb313602ec900ae8c3701f27c4939ecbdb1b2a9d720fa97c",
+      "identical": false,
+      "equal_after_path_and_trailing_whitespace": true
+    },
+    "run_reserve_sensitivity.py": {
+      "available": true,
+      "current_sha256": "a98fa1e7a19ee8b85c104edea43f9b47c6c60a135a459e2634896a32fe58be23",
+      "supplement_sha256": "8e415701cb94ac5425d50749a8c4fcc7674aead4c72a8a78b8b5f02ef695813c",
+      "identical": false,
+      "equal_after_path_and_trailing_whitespace": true
+    },
+    "run_uacg_experiment.py": {
+      "available": true,
+      "current_sha256": "bd16e0ff507bf351cf5009632742c7f9bafacce56408de6249171add50bf65e0",
+      "supplement_sha256": "8ba77dcf9d7c9779b64d28925d4c4ff2ad3ec3dce65e751aa8ae70e7a4363f9e",
+      "identical": false,
+      "equal_after_path_and_trailing_whitespace": true
+    }
+  },
+  "archive_sha256": {
+    "development_grid_summary.csv": "ac238a7adea9812734dfa07f0b110371e5c03c52514df2abea25814ae62eaa8e",
+    "REPORT.md": "b5c5f1f1c10aa986d4ea7126662012bf43bec3e4c83514cfc2c05421e66c2023",
+    "development_workloads.csv": "2d300d412dd002e481672adbe0baa82dfa09b0c81a4c299e0e23a2afb0a141fc",
+    "frozen_protocol.json": "cf8bf6713cea16b1d3ed00e05759b61ece2ff8bfe30aed711b062e49031fc8cd",
+    "held_out_workloads.csv": "e44de396a044d98504708818d7e7d9b1889152d61baaaf248b734a0597df3c57",
+    "held_out_pairs.csv": "2a69fe256c8dbb79d9bbafbd5be581121e829e0d9910f185507fbebf9daf4e42",
+    "held_out_summary.csv": "bd0520b52f9a0010fa83c53bb06c494387b2f52ae18309371e5ca8b7f11c5c3d"
+  },
+  "methods": [
+    "racs_u",
+    "tuned_fixed",
+    "no_reserve",
+    "nominal_milp",
+    "rate_only"
+  ],
+  "rate_grid": [
+    0.1,
+    0.14,
+    0.16,
+    0.18,
+    0.2
+  ],
+  "rate_selection": "development high coverage, then less booking, then grid order",
+  "nominal_headroom": {
+    "rate_loss": 0,
+    "end_loss": 0,
+    "setup_seconds": 0
+  },
+  "nominal_milp": {
+    "label": "generic restricted-plan nominal MILP; not Levinson reimplementation",
+    "scope": "all 40/80 tasks in one solve",
+    "time_limit_seconds": 60.0,
+    "mip_rel_gap": 0.0,
+    "objective": "maximize admitted nominal priority; no tie perturbation",
+    "pool": "shared six templates in direct/fallback/forced-one-hop views, deduplicated, empty ledger",
+    "constraints": "one plan per task, resource overlap cliques, cumulative storage, shared booking cap",
+    "limitation": "fixed empty-ledger slots may disadvantage MILP; not universal optimum"
+  },
+  "rate_only_label": "static development-tuned rate-only ablation; not Chi RHRS",
+  "trials_key": "(20261205, split, case, level)",
+  "draws": 500,
+  "bootstrap": "10000 paired workload resamples, six per stratum, seed 20261205; pointwise 95% percentile CI",
+  "versions": {
+    "python": "3.11.5",
+    "numpy": "1.24.3",
+    "scipy": "1.11.1"
+  },
+  "command": "python reservation/run_literature_reservation_comparison.py --workers 4 --out <fresh-output>"
+}

@@ -141,6 +141,21 @@ contacts and per-request schedules are not redistributed.
 
 ## Interpretation
 
+### Fewest-relays control with the same rescue fallback
+
+The fresh comparison in `replay/fewest_relays_rescue_twenty_20261211` and
+`replay/fewest_relays_rescue_three_20261211` runs the same fail-only rescue
+search for both selectors. Only the ranking of feasible plans differs.
+Across the six 20-satellite profile/payload conditions, RACS-rescue and
+fewest-relays+rescue both average 93.5 completions and 531.0 priority points.
+They use relays for 10.3 and 8.3 completed requests, respectively. Their
+mean delivery latencies are 5.50 and 5.58 hours. Earliest finish averages
+93.0 completions, 528.2 priority points, 13.0 relay-using requests and
+5.46 hours on those same conditions. In the six 3-satellite conditions,
+the two rescue selectors tie at 95.0 completions, 568.0 priority points,
+zero relay-using requests and 22.58 hours. These descriptive means are not
+independent deployment-level evidence.
+
 The data do not support a blanket claim that RACS is better on every metric.
 They support a narrower positive claim: the targeted rescue extension improves
 two high-payload 20-satellite cases without changing the other ten, and it

@@ -1,0 +1,158 @@
+{
+  "seed": 20261205,
+  "draws": 500,
+  "bootstraps": 10000,
+  "test": [
+    [
+      600,
+      40,
+      "regular"
+    ],
+    [
+      601,
+      40,
+      "regular"
+    ],
+    [
+      602,
+      40,
+      "regular"
+    ],
+    [
+      603,
+      40,
+      "regular"
+    ],
+    [
+      604,
+      40,
+      "regular"
+    ],
+    [
+      605,
+      40,
+      "regular"
+    ],
+    [
+      610,
+      40,
+      "sparse"
+    ],
+    [
+      611,
+      40,
+      "sparse"
+    ],
+    [
+      612,
+      40,
+      "sparse"
+    ],
+    [
+      613,
+      40,
+      "sparse"
+    ],
+    [
+      614,
+      40,
+      "sparse"
+    ],
+    [
+      615,
+      40,
+      "sparse"
+    ],
+    [
+      620,
+      80,
+      "regular"
+    ],
+    [
+      621,
+      80,
+      "regular"
+    ],
+    [
+      622,
+      80,
+      "regular"
+    ],
+    [
+      623,
+      80,
+      "regular"
+    ],
+    [
+      624,
+      80,
+      "regular"
+    ],
+    [
+      625,
+      80,
+      "regular"
+    ],
+    [
+      630,
+      80,
+      "sparse"
+    ],
+    [
+      631,
+      80,
+      "sparse"
+    ],
+    [
+      632,
+      80,
+      "sparse"
+    ],
+    [
+      633,
+      80,
+      "sparse"
+    ],
+    [
+      634,
+      80,
+      "sparse"
+    ],
+    [
+      635,
+      80,
+      "sparse"
+    ]
+  ],
+  "caps": {
+    "40_regular": 1700,
+    "40_sparse": 1169,
+    "80_regular": 2782,
+    "80_sparse": 2422
+  },
+  "declared": [
+    "moderate",
+    "high"
+  ],
+  "actual_multipliers": [
+    1.0,
+    1.25
+  ],
+  "dependence": [
+    "independent",
+    "shared-endpoint"
+  ],
+  "chosen_profile_fixed": {
+    "moderate": {
+      "rate_loss": 0.09,
+      "end_loss": 0.028499999999999998,
+      "setup_seconds": 2
+    },
+    "high": {
+      "rate_loss": 0.16,
+      "end_loss": 0.04,
+      "setup_seconds": 4
+    }
+  },
+  "note": "Policies are frozen before replay; correlations preserve uniform marginals."
+}

@@ -24,3 +24,8 @@ venv/
 # Existing evidence is tracked explicitly; do not add new run outputs by default.
 /results/*
 /reservation/results/*
+
+# Release only aggregate synthetic summaries. Provider-derived per-task traces
+# from the score diagnostic stay local, even when their scripts are public.
+!/reservation/results/profile_budget_sweep_20261211/
+!/reservation/results/correlated_stress_20261211/

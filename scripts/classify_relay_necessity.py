@@ -106,8 +106,9 @@ def classify_selected_relays(instance: dict, plans: list, *, whole_pass: bool,
                              plan_filter=None) -> list[dict]:
     """Conservatively distinguish physical need from a generated-plan choice.
 
-    A missing generated direct candidate may reflect contention *or* limits of
-    the six-template generator, so that case is intentionally unresolved.
+    A route constructible only by the single-satellite generator is not a
+    ranking preference within the six-template pool. Keep that case separate
+    from both same-pool preference and unresolved contention/search limits.
     """
     labels = {row["request"]: row for row in classify_requests(instance,
                                                                 whole_pass=whole_pass)}
@@ -123,13 +124,22 @@ def classify_selected_relays(instance: dict, plans: list, *, whole_pass: bool,
             if label["label"] == "RELAY_ONLY":
                 reason = "necessary_in_isolation"
             elif label["label"] == "DIRECT":
-                generated_direct = scheduler.candidate_plans(instance, task, ledger,
-                                                               single=True)
+                same_pool = scheduler.candidate_plans(instance, task, ledger,
+                                                       single=False)
                 if plan_filter is not None:
-                    generated_direct = [candidate for candidate in generated_direct
-                                        if plan_filter(instance, candidate)]
-                reason = ("preference_with_generated_direct" if generated_direct
-                          else "contention_or_generator_limit")
+                    same_pool = [candidate for candidate in same_pool
+                                 if plan_filter(instance, candidate)]
+                if any(not candidate.relays for candidate in same_pool):
+                    reason = "preference_with_same_pool_direct"
+                else:
+                    single_sat = scheduler.candidate_plans(instance, task, ledger,
+                                                            single=True)
+                    if plan_filter is not None:
+                        single_sat = [candidate for candidate in single_sat
+                                      if plan_filter(instance, candidate)]
+                    reason = ("direct_only_under_single_sat_generator"
+                              if any(not candidate.relays for candidate in single_sat)
+                              else "contention_or_generator_limit")
             else:
                 reason = "outside_audit_scope"
             rows.append(dict(request=task["id"], isolated_label=label["label"],

@@ -1,0 +1,145 @@
+{
+  "python": "3.11.5",
+  "input": {
+    "filename": "geometry.json",
+    "schema": "common-geometry-v2",
+    "provider": "EOS-Bench-derived archived common-geometry contacts",
+    "sha256": "9e5858111430b631f86c3282c604d7551c4b4cce4a44a5a7054f8d91b050a6c6",
+    "window_sha256": "c8b70a52323925be51697be6ff89baff698932fff8a54625d79b195b13490bc6",
+    "source_sha256": "1ee36edc00612eb2ef1bd67972e064b565cab813c0b6a5448818b118be5a2724",
+    "windows": {
+      "obs": 569,
+      "s2g": 342,
+      "isl": 133
+    }
+  },
+  "cases": [
+    {
+      "profile": "original",
+      "payload_gb": 0.01,
+      "setup_s": 10,
+      "satellites": 20,
+      "station": "gs1",
+      "urgent_fraction": 0.0,
+      "task_order_sha256": "f509f5276cddd80730c68d49d03256eff18179a4cf5c4cedf7160181967b1390",
+      "effective_tasks_sha256": "cccb25f4160506996bc8f630cb8cef4c2ff38fbafe05e4434abb9e95738111e6",
+      "effective_contacts_sha256": "2c6dbdb7809ca8105e3eecda70a7e9ac713870fc23b7f7deb2b3fdc5381a9f02",
+      "deadline_floor_clips": 0
+    },
+    {
+      "profile": "original",
+      "payload_gb": 1.0,
+      "setup_s": 10,
+      "satellites": 20,
+      "station": "gs1",
+      "urgent_fraction": 0.0,
+      "task_order_sha256": "f509f5276cddd80730c68d49d03256eff18179a4cf5c4cedf7160181967b1390",
+      "effective_tasks_sha256": "db17b9d3a4c62a885c07252f28cf2e882a32bf71beb4008670657675fa4e3d53",
+      "effective_contacts_sha256": "2c6dbdb7809ca8105e3eecda70a7e9ac713870fc23b7f7deb2b3fdc5381a9f02",
+      "deadline_floor_clips": 0
+    },
+    {
+      "profile": "original",
+      "payload_gb": 3.0,
+      "setup_s": 10,
+      "satellites": 20,
+      "station": "gs1",
+      "urgent_fraction": 0.0,
+      "task_order_sha256": "f509f5276cddd80730c68d49d03256eff18179a4cf5c4cedf7160181967b1390",
+      "effective_tasks_sha256": "5f5c7903ee6f23b47983d0eccaca8b66fe3014353b103983821ac41b9c18ce8d",
+      "effective_contacts_sha256": "2c6dbdb7809ca8105e3eecda70a7e9ac713870fc23b7f7deb2b3fdc5381a9f02",
+      "deadline_floor_clips": 0
+    },
+    {
+      "profile": "modified",
+      "payload_gb": 0.01,
+      "setup_s": 10,
+      "satellites": 20,
+      "station": "gs1",
+      "urgent_fraction": 0.1,
+      "task_order_sha256": "61f921bf45497ba2f9ab0d20afbbbd2b4b00afec42bd03739f7b5bccf64657c0",
+      "effective_tasks_sha256": "e3595460dc3f1138577a6014ffb06e270c5c26a642b578b10fb707e5d9a5083f",
+      "effective_contacts_sha256": "2c6dbdb7809ca8105e3eecda70a7e9ac713870fc23b7f7deb2b3fdc5381a9f02",
+      "deadline_floor_clips": 0
+    },
+    {
+      "profile": "modified",
+      "payload_gb": 1.0,
+      "setup_s": 10,
+      "satellites": 20,
+      "station": "gs1",
+      "urgent_fraction": 0.1,
+      "task_order_sha256": "61f921bf45497ba2f9ab0d20afbbbd2b4b00afec42bd03739f7b5bccf64657c0",
+      "effective_tasks_sha256": "f6bc0643b4c4bf1ea44df4932f8e40c8bcfce32c67cb6404ac2038e7e929264d",
+      "effective_contacts_sha256": "2c6dbdb7809ca8105e3eecda70a7e9ac713870fc23b7f7deb2b3fdc5381a9f02",
+      "deadline_floor_clips": 0
+    },
+    {
+      "profile": "modified",
+      "payload_gb": 3.0,
+      "setup_s": 10,
+      "satellites": 20,
+      "station": "gs1",
+      "urgent_fraction": 0.1,
+      "task_order_sha256": "61f921bf45497ba2f9ab0d20afbbbd2b4b00afec42bd03739f7b5bccf64657c0",
+      "effective_tasks_sha256": "9d287b4e5e5b646ccd35aa6de7ed0f6dc4242c5d32c66d4a28898eff06285fc2",
+      "effective_contacts_sha256": "2c6dbdb7809ca8105e3eecda70a7e9ac713870fc23b7f7deb2b3fdc5381a9f02",
+      "deadline_floor_clips": 0
+    }
+  ],
+  "physics": {
+    "slew_seconds": 20.0,
+    "s2g_capacity_factor": 0.8,
+    "isl_capacity_factor": 0.85,
+    "capture_energy_wh_per_second": 0.25,
+    "tx_energy_wh_per_gb": 25.0,
+    "relay_energy_wh_per_gb": 10.0,
+    "default_initial_soc_wh": 120.0,
+    "default_battery_capacity_wh": 120.0,
+    "solver_batch_size": 20,
+    "solver_time_limit_seconds": 1.0,
+    "provenance": "Controlled deterministic stress configuration; values are not claimed as universal spacecraft constants."
+  },
+  "reference_weights": {
+    "margin": 2.8,
+    "spread": 0.4,
+    "congestion": 2.2,
+    "risk": 1.6,
+    "relay": 0.15,
+    "delay": 0.15
+  },
+  "request_order": "lifetime (not FIFO)",
+  "seed": null,
+  "policies": [
+    "racs",
+    "earliest",
+    "capture_first"
+  ],
+  "algorithm": "per-request irreversible capture, then bounded earliest-arrival contact routing",
+  "route_scope": "direct or one complete-payload ISL, then possibly fragmented downlink",
+  "relay_search": "all feasible integer-second first-hop starts; strictly dominated late starts pruned",
+  "capture_search": "earliest resource-free interval per observation window, buffer and physics screened",
+  "buffer_policy": "orphans retained indefinitely; no deletion, expiry, retry or capture rollback",
+  "physics_scope": "existing plan-wise screen; no new cumulative battery or cross-task slew guard",
+  "source_sha256": {
+    "scripts/run_capture_first_routing_comparison.py": "beb52e167d78cb305868ab64d4e9634bf2ba257bc6342949479a9793ebc85c5e",
+    "tests/test_capture_first_routing_comparison.py": "00d08a32c95b844807df6c34e611636e276fc7ebaba5185c75eb4f828cb1882e",
+    "scripts/matched_scheduler.py": "e2ceeeaa0cbc8824090a4a065583c3f95e2d886b81363a58366442cc0cc4eeb6",
+    "scripts/rolling_horizon_batch_scheduler.py": "a17425dcb8ceb827d852169cd9ed1392e02c5d32901fab296229be4e06e1c081",
+    "scripts/run_full_track_regime_sweep.py": "46076d31b46d2e817ab83455aae594a25156c2aa2708d5446c5d1613a7478b0d",
+    "scripts/parameter_registry.py": "9fa29190bf82cbf1905be5327d5640d0689b2a7bca79fe642820ddebac2363c3",
+    "results/consistent_contacts/manifest.json": "4ead216baf0fa7a84acaa2f1b3832144dbcf3eee9d866fc267fb75653b185eab",
+    "parameters/full_track_physics.json": "d0ce4c071098246c924f8f5ec987d787e1bd3ce701d6150db7e0e3cadb5529d9"
+  },
+  "outputs_sha256": {
+    "summary.csv": "e820b67aab6fcde935669d39e1ff5845a08525a07ee1e969a4501659a116c4da"
+  },
+  "restricted_data_policy": "aggregate counts and hashes only; no task IDs, contact rows or schedules",
+  "limitations": [
+    "Not a reproduction of Lowe CGS or exact CGR/SABR.",
+    "Offline lifetime order, not a causal distributed DTN simulation.",
+    "Same route depth/resources, different route search from existing RACS generator.",
+    "Greedy capture uses earliest slot per window, not all delayed capture times.",
+    "Single archived workload and deterministic stress views; no statistical generalization."
+  ]
+}

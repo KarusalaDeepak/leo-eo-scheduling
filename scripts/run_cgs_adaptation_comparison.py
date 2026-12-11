@@ -24,7 +24,8 @@ from run_capture_first_routing_comparison import digest
 
 
 ROOT = Path(__file__).resolve().parents[1]
-POLICIES = ("racs", "earliest", "racs_rescue", "racs_expanded", "capture_first",
+POLICIES = ("racs", "earliest", "racs_rescue", "fewest_relays_rescue",
+            "racs_expanded", "capture_first",
             "cgs_matched_order", "cgs_arrival_order")
 
 
@@ -111,7 +112,7 @@ def schedule(instance: dict, policy: str) -> tuple[list[m.Plan], dict]:
     candidate_plans_evaluated = 0
     rescue_attempts = rescue_successes = 0
     for task in tasks:
-        if policy == "racs_rescue":
+        if policy in ("racs_rescue", "fewest_relays_rescue"):
             candidates = [p for p in m.candidate_plans(instance, task, ledger)
                           if batch.physics_feasible(instance, p)]
             if not candidates:
@@ -121,7 +122,9 @@ def schedule(instance: dict, policy: str) -> tuple[list[m.Plan], dict]:
                 if candidates:
                     rescue_successes += 1
             if candidates:
-                plan = m.select(candidates, "racs", None, m.REFERENCE_WEIGHTS)
+                selector = "racs" if policy == "racs_rescue" else "fewest_relays"
+                plan = m.select(candidates, selector, None,
+                                m.REFERENCE_WEIGHTS if selector == "racs" else None)
                 m.commit(plan, ledger)
                 selected.append(plan)
             continue
@@ -243,7 +246,9 @@ def run(geometry: Path, out: Path, volumes: list[float]) -> None:
         rescue_definition=("racs_rescue first runs the unmodified six-template RACS. "
                            "Only if it has no feasible plan does it search the same "
                            "pickup/earliest-route candidate set used by the CGS adaptation "
-                           "and rank those candidates with the original RACS weights."),
+                           "and rank those candidates with the original RACS weights. "
+                           "fewest_relays_rescue uses the identical generator and fallback "
+                           "trigger, but selects fewest relays then earliest completion."),
         physics=physics,
         source_sha256={str(path.relative_to(ROOT)): routing.digest(path.read_bytes())
                        for path in sources},

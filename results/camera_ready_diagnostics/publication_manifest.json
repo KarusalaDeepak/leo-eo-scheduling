@@ -14,6 +14,76 @@
   "source_binding": "The enclosing Git commit and external release manifest identify the scientific code.",
   "files": [
     {
+      "path": "results/literature_routing/run/manifest.json",
+      "bytes": 6453,
+      "sha256": "7b264c193ae1908442d9d44ad49f967edc1a41e35169983b8140c1d00720684a"
+    },
+    {
+      "path": "results/literature_routing/run/summary.csv",
+      "bytes": 3337,
+      "sha256": "e820b67aab6fcde935669d39e1ff5845a08525a07ee1e969a4501659a116c4da"
+    },
+    {
+      "path": "results/literature_routing/verification.json",
+      "bytes": 1337,
+      "sha256": "f0e4cbaa5ade60fb9f827ad833d1e22bd11c85202c67b355cfaddacc3635b3a9"
+    },
+    {
+      "path": "results/literature_reservations/preregistered_protocol.json",
+      "bytes": 11858,
+      "sha256": "cc9a24432c7156968df05c2dc816a01d2523cf365f680ed9ffdeaad6e467d1ef"
+    },
+    {
+      "path": "results/literature_reservations/frozen_protocol.json",
+      "bytes": 12109,
+      "sha256": "aee3e976bd05f23e290fd5a6929041f37781189ff7aa69bc870d2e5f1052cc64"
+    },
+    {
+      "path": "results/literature_reservations/development_rate_summary.csv",
+      "bytes": 271,
+      "sha256": "cef135c9f087197456cbec6f9e47da40c7c97d19f7cd40defae9d59bd9724611"
+    },
+    {
+      "path": "results/literature_reservations/development_workloads.csv",
+      "bytes": 15056,
+      "sha256": "68908d39e4e5f8df723cfd96ea8692974dc44873e3d682ca4bbb1599a988a354"
+    },
+    {
+      "path": "results/literature_reservations/held_out_workloads.csv",
+      "bytes": 78671,
+      "sha256": "920bf8f0f4fdd62f7cbadf7474a07096ec7e79be3a6bfa5a306239e918ec1b42"
+    },
+    {
+      "path": "results/literature_reservations/held_out_summary.csv",
+      "bytes": 9052,
+      "sha256": "f0ae704f4d36d63e0aa1e2cef375850908fe2ee8e72a5bb47982d8ed18340cf3"
+    },
+    {
+      "path": "results/literature_reservations/held_out_pairs.csv",
+      "bytes": 34430,
+      "sha256": "afd894ba15e1ae9565e4cd64bd7d03ca97a4d335cbf0b8d1f7b1525111131d21"
+    },
+    {
+      "path": "results/literature_reservations/solver_diagnostics.csv",
+      "bytes": 4234,
+      "sha256": "a852b74d672ca53664892da3601e2f60e84405fbf6ff30a146fed2786ab0d696"
+    },
+    {
+      "path": "results/literature_reservations/archive_replay_check.json",
+      "bytes": 70,
+      "sha256": "8784ed380e88cfed7268aef9d3b39b9b4d257ff6797b83c7dc986ae785a11f8c"
+    },
+    {
+      "path": "results/literature_reservations/completion.json",
+      "bytes": 1044,
+      "sha256": "ef9ef4001cf92ce5792e6c01df34b1970c25a3bde2e409fffefc199bd1d96e34"
+    },
+    {
+      "path": "results/literature_reservations/validation.json",
+      "bytes": 1305,
+      "sha256": "a6f0049ddc22f050d07001b8138234717a3edc3f3166ac59beda8ad281931029"
+    },
+    {
       "path": "results/camera_ready_diagnostics/camera_ready_diagnostics.json",
       "bytes": 3876,
       "sha256": "a34ddad4f5822e4ccc42ad988121ee16a3284cf8d52cb74db4454547c9ba1685"

@@ -111,7 +111,26 @@ def test_relay_use_labels_do_not_overclaim_contention():
     chosen_relay = SimpleNamespace(task_id="request", relays=[("s0", "s1", 2, 3, 0.8, 0.1)],
                                    reservations=[], events=[])
     assert classify_selected_relays(instance, [chosen_relay], whole_pass=True)[0][
-        "relay_use_reason"] == "preference_with_generated_direct"
+        "relay_use_reason"] == "preference_with_same_pool_direct"
     instance["downlinks"]["s0"] = []
     assert classify_selected_relays(instance, [chosen_relay], whole_pass=True)[0][
         "relay_use_reason"] == "necessary_in_isolation"
+
+
+def test_direct_plan_outside_six_template_pool_is_not_called_a_preference(monkeypatch):
+    import classify_relay_necessity as audit
+
+    task = {"id": "request", "arrival": 0, "deadline": 20, "priority": 4,
+            "atoms": [{"id": "tile", "duration": 1, "volume": 0.1}]}
+    instance = {"tasks": [task], "obs": {"tile": [("s0", 0, 5)]},
+                "downlinks": {"s0": [("ground", 5, 10, 0.8)]},
+                "isl": {}, "storage": {"s0": 1.0}}
+    chosen_relay = SimpleNamespace(task_id="request", relays=[("s0", "s1")],
+                                   reservations=[], events=[])
+    monkeypatch.setattr(audit.scheduler, "candidate_plans",
+                        lambda instance, task, ledger, single=False:
+                        [SimpleNamespace(relays=[])] if single else
+                        [SimpleNamespace(relays=[("s0", "s1")])])
+    reason = classify_selected_relays(instance, [chosen_relay], whole_pass=True)[0][
+        "relay_use_reason"]
+    assert reason == "direct_only_under_single_sat_generator"

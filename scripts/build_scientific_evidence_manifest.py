@@ -11,6 +11,20 @@ from pathlib import Path, PurePosixPath
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC_EVIDENCE_FILES = (
+    'results/literature_routing/run/manifest.json',
+    'results/literature_routing/run/summary.csv',
+    'results/literature_routing/verification.json',
+    'results/literature_reservations/preregistered_protocol.json',
+    'results/literature_reservations/frozen_protocol.json',
+    'results/literature_reservations/development_rate_summary.csv',
+    'results/literature_reservations/development_workloads.csv',
+    'results/literature_reservations/held_out_workloads.csv',
+    'results/literature_reservations/held_out_summary.csv',
+    'results/literature_reservations/held_out_pairs.csv',
+    'results/literature_reservations/solver_diagnostics.csv',
+    'results/literature_reservations/archive_replay_check.json',
+    'results/literature_reservations/completion.json',
+    'results/literature_reservations/validation.json',
     'results/camera_ready_diagnostics/camera_ready_diagnostics.json',
     'results/camera_ready_diagnostics/common_ledger_by_instance.csv',
     'results/camera_ready_diagnostics/full_margin_mechanisms_by_instance.csv',

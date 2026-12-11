@@ -21,7 +21,7 @@ if __name__ == '__main__':
             ax.bar(x,on.completed-off.completed,bottom=off.completed,color='#d89a48',width=.55,
                    label='Gained; no direct route' if x==0 else None)
             ax.plot([x-.34,x+.34],[off.imageable]*2,color='#242424',ls='--',lw=1,
-                    label='Individually imageable' if x==0 else None)
+                    label='Capture-feasible requests' if x==0 else None)
             ax.text(x,off.completed/2,str(off.completed),ha='center',va='center',color='white',fontsize=9)
             if on.necessary:
                 ax.text(x,off.completed+on.necessary/2,'+'+str(on.necessary),ha='center',va='center',fontsize=8)
