@@ -71,18 +71,26 @@ The tests and manifest check do not need external data.
 
 ## Reproduce the paper results
 
-Use the saved summaries to inspect results or redraw figures without rerunning the scheduler. For a fresh run, use the indicated inputs and compare the new outputs with the archived evidence. The experiment names below remain stable if manuscript table numbers change.
+The current IEEE Access manuscript has 12 tables and four figures. Use the
+saved summaries to inspect results or redraw data-driven figures without
+rerunning the scheduler. For a fresh run, use the indicated inputs and compare
+the new outputs with the archived evidence. Historical archive filenames may
+refer to earlier manuscript numbering.
 
-| Experiment | How to reproduce it | Inputs for a fresh run |
+| Current paper result | How to reproduce it | Inputs for a fresh run |
 | --- | --- | --- |
-| Station count, relay availability, batch size and later arrivals | [Station and batch experiments](docs/benchmark_reproduction.md#ground-station-and-batch-solver-overlay) | The 20-satellite EOS-Bench JSON identified in the guide |
-| Direct-delivery bounds, camera width, setup time and selector comparison | [Contact geometry and relay experiments](docs/contact_geometry.md) | The 3- and 20-satellite EOS-Bench JSONs identified in the guide |
-| Separately seeded relay-necessity replications | [Relay-necessity audit](docs/relay_necessity_audit.md#separately-seeded-synthetic-geometry-workloads) | The 20-satellite EOS-Bench JSON identified in the guide |
-| Reserve sensitivity, reserved contact time and matched-limit tests | [RACS-U reserve experiments](reservation/README.md) | None; generated workloads |
-| Retained benchmark comparison and diagnostic | [Legacy benchmark experiments](docs/benchmark_reproduction.md#legacy-dataport-comparison) | The nine IEEE DataPort JSONs identified by their saved hashes |
-| Restricted contact-option MILP | [Independent option-generation comparison](docs/contact_option_milp.md) | The 20-satellite EOS-Bench JSON identified in the guide |
+| Table 4; Figs. 1-2: delivery-overlay parameters, completion and priority | [Station and batch experiments](docs/benchmark_reproduction.md#ground-station-and-batch-solver-overlay) | The 20-satellite EOS-Bench JSON identified in the guide |
+| Table 5: restricted contact-option MILP | [Independent option-generation comparison](docs/contact_option_milp.md) | The 20-satellite EOS-Bench JSON identified in the guide |
+| Tables 6, 9; Fig. 3: reference geometry and camera-cone sweep | [Contact geometry and relay experiments](docs/contact_geometry.md) | The 3- and 20-satellite EOS-Bench JSONs identified in the guide |
+| Tables 7-8: seeded relay and receiver/pairing sensitivity | [Relay-necessity audit](docs/relay_necessity_audit.md#separately-seeded-synthetic-geometry-workloads) | The 20-satellite EOS-Bench JSON identified in the guide |
+| Table 10: matched route-selection comparison | [Contact geometry and relay experiments](docs/contact_geometry.md) | The 3- and 20-satellite EOS-Bench JSONs identified in the guide |
+| Tables 11-12: synthetic-workload rules and held-out RACS-U comparison | [RACS-U reserve experiments](reservation/README.md) | None; generated workloads |
 
-To redraw the seven data-driven figure files directly from the saved summaries, see [Plot saved results](docs/benchmark_reproduction.md#plot-saved-results). Figure 1 is a system schematic and Fig. 7 is a booking illustration in the manuscript, not experimental plots. The independent angle-validation audit is provided with the paper's contact-audit supplement; this repository does not include that audit package or the manuscript.
+Tables 1-3 describe related work, experiment scope and score terms; Figure 4
+is a downlink-contact schematic rather than a measured result. Historical
+DataPort and additional plotting outputs remain in the repository but are not
+numbered results in the current paper. The independent angle-validation audit
+is in the paper's contact-audit supplement, not in this public repository.
 
 The archived results come from controlled scenarios, not operational measurements. External inputs must be obtained from their providers. Raw or source-derived scenario files, per-request route traces from external inputs, and manuscript files are not included. Write replays to a fresh `replay/` directory so the saved results remain intact.
 
